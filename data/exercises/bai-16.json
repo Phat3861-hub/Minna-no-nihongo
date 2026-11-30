@@ -1,0 +1,204 @@
+{
+  "lesson": 16,
+  "questions": [
+    {
+      "question": "あさ ジョギングを（　）、シャワーを あびます。",
+      "meaning": "Buổi sáng tôi chạy bộ rồi tắm.",
+      "options": ["して", "します", "した", "しって"],
+      "answer": 0,
+      "explanation": "Nối hai hành động liên tiếp bằng thể て: V1 て、V2. します → して."
+    },
+    {
+      "question": "きのう デパートへ いって、くつを（　）。",
+      "meaning": "Hôm qua tôi đi cửa hàng bách hóa và đã mua giày.",
+      "options": ["かいました", "かいます", "かって", "かいましょう"],
+      "answer": 0,
+      "explanation": "Thì của cả câu do động từ cuối quyết định. きのう (hôm qua) nên dùng quá khứ: かいました."
+    },
+    {
+      "question": "うちへ かえって、ばんごはんを（　）、ねました。",
+      "meaning": "Tôi về nhà, ăn tối rồi đi ngủ.",
+      "options": ["たべて", "たべました", "たべ", "たべって"],
+      "answer": 0,
+      "explanation": "Các hành động ở giữa câu đều ở thể て; chỉ động từ cuối mang thì. たべます (nhóm II) → たべて."
+    },
+    {
+      "question": "シャワーを（　）から、ねます。",
+      "meaning": "Tắm xong rồi tôi đi ngủ.",
+      "options": ["あびて", "あびって", "あんで", "あびます"],
+      "answer": 0,
+      "explanation": "あびます là nhóm II (ngoại lệ âm hàng い) → あびて. V1 て から V2: sau khi V1 thì V2."
+    },
+    {
+      "question": "しごとが おわって（　）、のみに いきましょう。",
+      "meaning": "Sau khi xong việc, mình đi uống nhé.",
+      "options": ["から", "まで", "を", "が"],
+      "answer": 0,
+      "explanation": "V1 て から、V2: nhấn mạnh V2 xảy ra sau khi V1 hoàn thành."
+    },
+    {
+      "question": "コンサート（　）おわってから、しょくじしました。",
+      "meaning": "Sau khi buổi hòa nhạc kết thúc, chúng tôi đã ăn.",
+      "options": ["が", "は", "を", "に"],
+      "answer": 0,
+      "explanation": "Chủ ngữ trong mệnh đề V て から đi với が."
+    },
+    {
+      "question": "この へやは（　）、あかるいです。",
+      "meaning": "Căn phòng này rộng và sáng.",
+      "options": ["ひろくて", "ひろいで", "ひろくで", "ひろいて"],
+      "answer": 0,
+      "explanation": "Tính từ い nối câu: bỏ い, thêm くて. ひろい → ひろくて."
+    },
+    {
+      "question": "きょうは てんきが（　）、あたたかいです。",
+      "meaning": "Hôm nay trời đẹp và ấm áp.",
+      "options": ["よくて", "いくて", "いいで", "よいで"],
+      "answer": 0,
+      "explanation": "いい là ngoại lệ: いい → よくて."
+    },
+    {
+      "question": "カリナさんは（　）、しんせつです。",
+      "meaning": "Chị Karina xinh đẹp và tốt bụng.",
+      "options": ["きれいで", "きれいくて", "きれいて", "きれいなで"],
+      "answer": 0,
+      "explanation": "きれい là tính từ な (dù kết thúc bằng い): bỏ な, thêm で → きれいで."
+    },
+    {
+      "question": "ならは（　）、いい まちです。",
+      "meaning": "Nara yên tĩnh và là một thành phố đẹp.",
+      "options": ["しずかで", "しずかくて", "しずかなで", "しずかて"],
+      "answer": 0,
+      "explanation": "Tính từ な nối câu: しずかな → しずかで."
+    },
+    {
+      "question": "ワットさんは イギリスじん（　）、さくらだいがくの せんせいです。",
+      "meaning": "Anh Watt là người Anh, là giáo viên trường Đại học Sakura.",
+      "options": ["で", "て", "くて", "が"],
+      "answer": 0,
+      "explanation": "Danh từ nối câu: N + で."
+    },
+    {
+      "question": "おおさかは たべもの（　）おいしいです。",
+      "meaning": "Osaka thì đồ ăn ngon.",
+      "options": ["が", "を", "で", "に"],
+      "answer": 0,
+      "explanation": "N1 は N2 が A: N2 là mặt/bộ phận của N1 được miêu tả, đi với が."
+    },
+    {
+      "question": "マリアさんは かみが（　）。",
+      "meaning": "Chị Maria tóc dài.",
+      "options": ["ながいです", "ながくです", "ながいでした", "ながいます"],
+      "answer": 0,
+      "explanation": "N1 は N2 が A です: マリアさんは かみが ながいです."
+    },
+    {
+      "question": "ミラーさんは せが たかくて、め（　）あおいです。",
+      "meaning": "Anh Miller cao và mắt xanh.",
+      "options": ["が", "を", "で", "の"],
+      "answer": 0,
+      "explanation": "Miêu tả đặc điểm cơ thể: N1 は N2 が A. め が あおい."
+    },
+    {
+      "question": "わたしは まいあさ 7じの でんしゃ（　）のります。",
+      "meaning": "Mỗi sáng tôi lên chuyến tàu 7 giờ.",
+      "options": ["に", "を", "で", "へ"],
+      "answer": 0,
+      "explanation": "Lên phương tiện dùng trợ từ に: でんしゃに のります."
+    },
+    {
+      "question": "つぎの えきで でんしゃ（　）おります。",
+      "meaning": "Tôi xuống tàu ở ga tiếp theo.",
+      "options": ["を", "に", "で", "が"],
+      "answer": 0,
+      "explanation": "Rời khỏi phương tiện dùng を: でんしゃを おります."
+    },
+    {
+      "question": "わたしは きょねん だいがく（　）でました。",
+      "meaning": "Năm ngoái tôi đã tốt nghiệp đại học.",
+      "options": ["を", "に", "で", "から"],
+      "answer": 0,
+      "explanation": "だいがくを でます: tốt nghiệp đại học. Nơi rời khỏi đi với を."
+    },
+    {
+      "question": "でんしゃを（　）から、バスに のります。",
+      "meaning": "Xuống tàu xong rồi lên xe buýt.",
+      "options": ["おりて", "おって", "おりって", "おんで"],
+      "answer": 0,
+      "explanation": "おります (降ります, xuống xe) là nhóm II → おりて."
+    },
+    {
+      "question": "この ボタンを（　）ください。",
+      "meaning": "Hãy bấm nút này.",
+      "options": ["おして", "おしって", "おいて", "おって"],
+      "answer": 0,
+      "explanation": "おします (nhóm I, âm し) → おして."
+    },
+    {
+      "question": "カードを（　）、あんしょうばんごうを おして ください。",
+      "meaning": "Hãy cho thẻ vào rồi bấm mã PIN.",
+      "options": ["いれて", "いって", "いれって", "いれます"],
+      "answer": 0,
+      "explanation": "いれます (nhóm II) → いれて. Nối các bước thao tác bằng thể て."
+    },
+    {
+      "question": "ぎんこうで おかねを（　）。",
+      "meaning": "Tôi rút tiền ở ngân hàng.",
+      "options": ["おろします", "おります", "だします", "いれます"],
+      "answer": 0,
+      "explanation": "おかねを おろします: rút tiền. おります là xuống (xe)."
+    },
+    {
+      "question": "だいがくまで（　）いきますか。── 16ばんの バスに のって、だいがくまえで おります。",
+      "meaning": "Đến trường đại học đi bằng cách nào? ── Lên xe buýt số 16 rồi xuống ở bến trước trường.",
+      "options": ["どうやって", "どれ", "どの", "どちら"],
+      "answer": 0,
+      "explanation": "どうやって dùng để hỏi cách thức, cách đi."
+    },
+    {
+      "question": "ミラーさんの かさは（　）ですか。── あの あおい かさです。",
+      "hint": "chọn trong nhiều chiếc ô",
+      "meaning": "Ô của anh Miller là cái nào? ── Là cái ô màu xanh kia.",
+      "options": ["どれ", "どの", "どうやって", "どんな"],
+      "answer": 0,
+      "explanation": "どれ đứng một mình như danh từ, dùng để chọn trong từ ba cái trở lên."
+    },
+    {
+      "question": "サントスさんは（　）ひとですか。── あの せが たかい ひとです。",
+      "meaning": "Anh Santos là người nào? ── Là người cao kia.",
+      "options": ["どの", "どれ", "どう", "どこ"],
+      "answer": 0,
+      "explanation": "どの + danh từ: N nào. どれ không đứng trước danh từ."
+    },
+    {
+      "question": "にほんごが じょうずですね。── いいえ、（　）。",
+      "meaning": "Tiếng Nhật của bạn giỏi nhỉ. ── Không, tôi còn kém lắm.",
+      "options": ["まだまだです", "すごいですね", "そうですね", "どういたしまして"],
+      "answer": 0,
+      "explanation": "Khi được khen, người Nhật thường đáp khiêm tốn: いいえ、まだまだです."
+    },
+    {
+      "question": "わたしは らいねん かいしゃ（　）やめて、くにへ かえります。",
+      "meaning": "Năm sau tôi sẽ nghỉ việc ở công ty và về nước.",
+      "options": ["を", "に", "で", "が"],
+      "answer": 0,
+      "explanation": "かいしゃを やめます: nghỉ việc ở công ty."
+    },
+    {
+      "question": "わたしは ＿＿ ＿＿ ★ ＿＿。",
+      "instruction": "Sắp xếp các từ cho đúng thứ tự và chọn từ ở vị trí ★.",
+      "meaning": "Tôi về nhà rồi làm bài tập.",
+      "options": ["から", "うちへ", "かえって", "しゅくだいを します"],
+      "answer": 0,
+      "explanation": "Câu đúng: わたしは うちへ かえって から しゅくだいを します。 V1 て から V2."
+    },
+    {
+      "question": "この まちは ＿＿ ＿＿ ★ ＿＿。",
+      "instruction": "Sắp xếp các từ cho đúng thứ tự và chọn từ ở vị trí ★.",
+      "meaning": "Thành phố này có nhiều cây xanh và yên tĩnh.",
+      "options": ["おおくて", "みどり", "が", "しずかです"],
+      "answer": 0,
+      "explanation": "Câu đúng: この まちは みどり が おおくて しずかです。 N1 は N2 が A くて、～."
+    }
+  ]
+}

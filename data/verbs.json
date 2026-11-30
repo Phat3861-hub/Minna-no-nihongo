@@ -46,11 +46,11 @@
       "みます (見ます)",
       "おきます (起きます)",
       "かります (借ります)",
-      "います"
+      "います",
+      "あびます (浴びます)",
+      "おります (降ります)"
     ],
     "later": [
-      "あびます (浴びます)",
-      "おります (降ります)",
       "できます",
       "きます (着ます, mặc)"
     ]
@@ -740,6 +740,15 @@
     {"lesson": 15, "masu": "しります", "kanji": "知ります", "vi": "biết", "group": 1, "exception": "Biết: しって います; không biết: しりません", "forms": {"dict": "しる", "te": "しって", "nai": "しらない", "ta": "しった"}},
     {"lesson": 15, "masu": "すみます", "kanji": "住みます", "vi": "sống, ở", "group": 1, "forms": {"dict": "すむ", "te": "すんで", "nai": "すまない", "ta": "すんだ"}},
     {"lesson": 15, "masu": "けんきゅうします", "kanji": "研究します", "vi": "nghiên cứu", "group": 3, "forms": {"dict": "けんきゅうする", "te": "けんきゅうして", "nai": "けんきゅうしない", "ta": "けんきゅうした"}},
-    {"lesson": 15, "masu": "おもいだします", "kanji": "思い出します", "vi": "nhớ lại", "group": 1, "forms": {"dict": "おもいだす", "te": "おもいだして", "nai": "おもいださない", "ta": "おもいだした"}}
+    {"lesson": 15, "masu": "おもいだします", "kanji": "思い出します", "vi": "nhớ lại", "group": 1, "forms": {"dict": "おもいだす", "te": "おもいだして", "nai": "おもいださない", "ta": "おもいだした"}},
+    {"lesson": 16, "masu": "のります", "kanji": "乗ります", "vi": "lên (tàu, xe)", "group": 1, "forms": {"dict": "のる", "te": "のって", "nai": "のらない", "ta": "のった"}},
+    {"lesson": 16, "masu": "おります", "kanji": "降ります", "vi": "xuống (tàu, xe)", "group": 2, "exception": "Âm り thuộc hàng い nhưng là nhóm II", "forms": {"dict": "おりる", "te": "おりて", "nai": "おりない", "ta": "おりた"}},
+    {"lesson": 16, "masu": "のりかえます", "kanji": "乗り換えます", "vi": "chuyển, đổi (tàu, xe)", "group": 2, "forms": {"dict": "のりかえる", "te": "のりかえて", "nai": "のりかえない", "ta": "のりかえた"}},
+    {"lesson": 16, "masu": "あびます", "kanji": "浴びます", "vi": "tắm (vòi sen)", "group": 2, "exception": "Âm び thuộc hàng い nhưng là nhóm II", "forms": {"dict": "あびる", "te": "あびて", "nai": "あびない", "ta": "あびた"}},
+    {"lesson": 16, "masu": "いれます", "kanji": "入れます", "vi": "cho vào, bỏ vào", "group": 2, "forms": {"dict": "いれる", "te": "いれて", "nai": "いれない", "ta": "いれた"}},
+    {"lesson": 16, "masu": "だします", "kanji": "出します", "vi": "lấy ra, nộp, gửi", "group": 1, "forms": {"dict": "だす", "te": "だして", "nai": "ださない", "ta": "だした"}},
+    {"lesson": 16, "masu": "おろします", "kanji": "下ろします", "vi": "rút (tiền)", "group": 1, "forms": {"dict": "おろす", "te": "おろして", "nai": "おろさない", "ta": "おろした"}},
+    {"lesson": 16, "masu": "やめます", "kanji": "辞めます", "vi": "nghỉ, bỏ (việc)", "group": 2, "forms": {"dict": "やめる", "te": "やめて", "nai": "やめない", "ta": "やめた"}},
+    {"lesson": 16, "masu": "おします", "kanji": "押します", "vi": "bấm, ấn", "group": 1, "forms": {"dict": "おす", "te": "おして", "nai": "おさない", "ta": "おした"}}
   ]
 }
