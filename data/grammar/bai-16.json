@@ -1,0 +1,111 @@
+{
+  "lesson": 16,
+  "title": "Nối câu bằng thể て, V てから, N1 は N2 が A",
+  "points": [
+    {
+      "pattern": "V1 て、V2 て、V3",
+      "meaning": "Làm V1, rồi V2, rồi V3 (nối các hành động theo thứ tự)",
+      "explanations": [
+        "Dùng thể て để nối hai hay nhiều hành động xảy ra liên tiếp, theo đúng thứ tự thời gian.",
+        "Thì của cả câu do động từ cuối cùng quyết định: ～ます (hiện tại, tương lai), ～ました (quá khứ).",
+        "Thường nối không quá ba hành động trong một câu."
+      ],
+      "examples": [
+        { "jp": "あさ ジョギングを して、シャワーを あびて、かいしゃへ いきます。", "vi": "Buổi sáng tôi chạy bộ, tắm rồi đi làm." },
+        { "jp": "こうべへ いって、えいがを みて、おちゃを のみました。", "vi": "Tôi đã đi Kobe, xem phim rồi uống trà." },
+        { "jp": "きのうは うちへ かえって、ばんごはんを たべて、ねました。", "vi": "Hôm qua tôi về nhà, ăn tối rồi đi ngủ." }
+      ]
+    },
+    {
+      "pattern": "A い → A くて、～",
+      "meaning": "Nối tính từ い với câu khác (vừa … vừa …)",
+      "explanations": [
+        "Bỏ い, thêm くて: おおきい → おおきくて, あかるい → あかるくて.",
+        "Ngoại lệ: いい → よくて.",
+        "Hai tính chất nối với nhau nên cùng chiều (cùng tốt hoặc cùng xấu). Nếu trái chiều thì dùng が (Bài 8)."
+      ],
+      "examples": [
+        { "jp": "ミラーさんは わかくて、げんきです。", "vi": "Anh Miller trẻ và khỏe mạnh." },
+        { "jp": "この へやは ひろくて、あかるいです。", "vi": "Căn phòng này rộng và sáng." },
+        { "jp": "きのうは てんきが よくて、あたたかかったです。", "vi": "Hôm qua trời đẹp và ấm." }
+      ]
+    },
+    {
+      "pattern": "A な／N → ～で、～",
+      "meaning": "Nối tính từ な hoặc danh từ với câu khác",
+      "explanations": [
+        "Tính từ な: bỏ な, thêm で: きれいな → きれいで, しずかな → しずかで.",
+        "Danh từ: N + で: がくせい → がくせいで.",
+        "Thì của câu do phần cuối quyết định."
+      ],
+      "examples": [
+        { "jp": "カリナさんは きれいで、しんせつです。", "vi": "Chị Karina xinh đẹp và tốt bụng." },
+        { "jp": "ならは しずかで、きれいな まちです。", "vi": "Nara là thành phố yên tĩnh và đẹp." },
+        { "jp": "カリナさんは インドネシアじんで、ふじだいがくの りゅうがくせいです。", "vi": "Chị Karina là người Indonesia, là du học sinh trường Đại học Fuji." }
+      ]
+    },
+    {
+      "pattern": "V1 て から、V2",
+      "meaning": "Sau khi làm V1 thì làm V2",
+      "explanations": [
+        "Nhấn mạnh V2 xảy ra sau khi V1 đã hoàn thành (V1 là điều kiện, việc phải làm trước).",
+        "Thì của câu do V2 quyết định.",
+        "Chủ ngữ của mệnh đề V1 て から đi với trợ từ が."
+      ],
+      "examples": [
+        { "jp": "くにへ かえって から、ちちの かいしゃで はたらきます。", "vi": "Sau khi về nước, tôi sẽ làm việc ở công ty của bố." },
+        { "jp": "コンサートが おわって から、レストランで しょくじしました。", "vi": "Sau khi buổi hòa nhạc kết thúc, chúng tôi đã ăn ở nhà hàng." },
+        { "jp": "てを あらって から、ごはんを たべます。", "vi": "Rửa tay xong rồi mới ăn cơm." }
+      ]
+    },
+    {
+      "pattern": "N1 は N2 が A",
+      "meaning": "N1 thì N2 (bộ phận / mặt nào đó) … (miêu tả đặc điểm)",
+      "explanations": [
+        "N1 là chủ đề, N2 là một bộ phận hoặc khía cạnh của N1, A miêu tả N2.",
+        "Hay dùng để tả người (tóc, mắt, chiều cao…) và nơi chốn (đồ ăn, phong cảnh…)."
+      ],
+      "examples": [
+        { "jp": "おおさかは たべものが おいしいです。", "vi": "Osaka thì đồ ăn ngon." },
+        { "jp": "マリアさんは かみが ながいです。", "vi": "Chị Maria tóc dài." },
+        { "jp": "ミラーさんは せが たかくて、めが あおいです。", "vi": "Anh Miller cao và mắt xanh." }
+      ]
+    },
+    {
+      "pattern": "N に のります／N を おります・でます",
+      "meaning": "Lên N (に) / Xuống, ra khỏi N (を)",
+      "explanations": [
+        "Nơi đi lên, đi vào dùng trợ từ に: でんしゃに のります, だいがくに はいります.",
+        "Nơi rời khỏi, đi ra dùng trợ từ を: でんしゃを おります, だいがくを でます, かいしゃを やめます."
+      ],
+      "examples": [
+        { "jp": "うめだで でんしゃに のって、きょうとで おります。", "vi": "Lên tàu ở Umeda và xuống ở Kyoto." },
+        { "jp": "わたしは きょねん だいがくを でました。", "vi": "Năm ngoái tôi đã tốt nghiệp đại học." }
+      ]
+    },
+    {
+      "pattern": "どうやって",
+      "meaning": "Làm thế nào / Bằng cách nào (hỏi cách thức, đường đi)",
+      "explanations": [
+        "Dùng để hỏi phương pháp, cách làm hoặc cách đi đến đâu đó.",
+        "Câu trả lời thường nối các bước bằng thể て."
+      ],
+      "examples": [
+        { "jp": "だいがくまで どうやって いきますか。── きょうとえきから 16ばんの バスに のって、だいがくまえで おります。", "vi": "Đến trường đại học đi thế nào? ── Từ ga Kyoto lên xe buýt số 16, xuống ở bến trước trường." },
+        { "jp": "この ことばは どうやって よみますか。", "vi": "Từ này đọc thế nào?" }
+      ]
+    },
+    {
+      "pattern": "どれ／どの N",
+      "meaning": "Cái nào / N nào (chọn trong số từ ba cái trở lên)",
+      "explanations": [
+        "どれ đứng một mình như danh từ; どの đứng trước danh từ.",
+        "Khi chọn giữa hai cái thì dùng どちら (Bài 12)."
+      ],
+      "examples": [
+        { "jp": "ミラーさんの かさは どれですか。── あの あおい かさです。", "vi": "Ô của anh Miller là cái nào? ── Là cái ô màu xanh kia." },
+        { "jp": "サントスさんは どの ひとですか。── あの せが たかくて、かみが くろい ひとです。", "vi": "Anh Santos là người nào? ── Là người cao, tóc đen kia." }
+      ]
+    }
+  ]
+}
