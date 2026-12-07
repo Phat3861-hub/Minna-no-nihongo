@@ -1,0 +1,90 @@
+{
+  "lesson": 17,
+  "title": "Thể ない, V ないで ください, V なければ なりません, V なくても いいです",
+  "points": [
+    {
+      "pattern": "Thể ない (V ない)",
+      "meaning": "Dạng phủ định thân mật của động từ",
+      "explanations": [
+        "Nhóm I: đổi âm hàng い ngay trước ます sang hàng あ rồi thêm ない: かきます → かかない, のみます → のまない, まちます → またない, かえります → かえらない.",
+        "Nhóm I có âm い trước ます thì đổi thành わ (không phải あ): かいます → かわない, はらいます → はらわない, あいます → あわない.",
+        "Nhóm II: bỏ ます, thêm ない: たべます → たべない, みます → みない, おぼえます → おぼえない.",
+        "Nhóm III: します → しない, きます → こない, しんぱいします → しんぱいしない.",
+        "Ngoại lệ: あります → ない."
+      ],
+      "examples": [
+        { "jp": "すいます → すわない、いそぎます → いそがない、あそびます → あそばない", "vi": "hút → không hút, vội → không vội, chơi → không chơi" },
+        { "jp": "でかけます → でかけない、わすれます → わすれない", "vi": "ra ngoài → không ra ngoài, quên → không quên" },
+        { "jp": "もって きます → もって こない、ざんぎょうします → ざんぎょうしない", "vi": "mang đến → không mang đến, làm thêm → không làm thêm" }
+      ]
+    },
+    {
+      "pattern": "V ない で ください",
+      "meaning": "Xin đừng / Đừng làm V",
+      "explanations": [
+        "Dùng để yêu cầu, nhắc nhở người khác không làm việc gì đó.",
+        "Cũng dùng để thể hiện sự quan tâm, bảo người khác không cần làm gì (しんぱいしないで ください)."
+      ],
+      "examples": [
+        { "jp": "ここで しゃしんを とらないで ください。", "vi": "Xin đừng chụp ảnh ở đây." },
+        { "jp": "わたしは げんきです。ですから、しんぱいしないで ください。", "vi": "Tôi khỏe. Vì thế, đừng lo lắng." },
+        { "jp": "たいせつな しりょうですから、なくさないで ください。", "vi": "Vì là tài liệu quan trọng nên đừng làm mất." }
+      ]
+    },
+    {
+      "pattern": "V ない → V なければ なりません",
+      "meaning": "Phải làm V (bắt buộc, nghĩa vụ)",
+      "explanations": [
+        "Bỏ い của thể ない, thêm ければ なりません: のまない → のまなければ なりません.",
+        "Mang nghĩa phải làm, bắt buộc làm, bất kể ý muốn của người làm.",
+        "Không có nghĩa phủ định dù có ない trong cấu trúc."
+      ],
+      "examples": [
+        { "jp": "くすりを のまなければ なりません。", "vi": "Tôi phải uống thuốc." },
+        { "jp": "あしたまでに ほんを かえさなければ なりません。", "vi": "Tôi phải trả sách trước ngày mai." },
+        { "jp": "パスポートを みせなければ なりませんか。── はい、みせなければ なりません。", "vi": "Có phải xuất trình hộ chiếu không? ── Vâng, phải xuất trình." }
+      ]
+    },
+    {
+      "pattern": "V ない → V なくても いいです",
+      "meaning": "Không làm V cũng được / Không cần làm V",
+      "explanations": [
+        "Bỏ い của thể ない, thêm くても いいです: いかない → いかなくても いいです.",
+        "Diễn tả việc không cần thiết phải làm.",
+        "Thường dùng để trả lời phủ định cho câu hỏi ～なければ なりませんか."
+      ],
+      "examples": [
+        { "jp": "あした こなくても いいです。", "vi": "Ngày mai không đến cũng được." },
+        { "jp": "くつを ぬがなければ なりませんか。── いいえ、ぬがなくても いいです。", "vi": "Có phải cởi giày không? ── Không, không cởi cũng được." },
+        { "jp": "どようびは ざんぎょうしなくても いいです。", "vi": "Thứ Bảy không cần làm thêm giờ." }
+      ]
+    },
+    {
+      "pattern": "N (tân ngữ) は",
+      "meaning": "Đưa tân ngữ lên làm chủ đề của câu",
+      "explanations": [
+        "Tân ngữ đi với を có thể được đưa lên đầu câu làm chủ đề; khi đó thay を bằng は.",
+        "Dùng khi muốn nhấn mạnh, nêu chủ đề đang nói tới."
+      ],
+      "examples": [
+        { "jp": "ここに にもつを おかないで ください。→ にもつは ここに おかないで ください。", "vi": "Hành lý thì đừng để ở đây." },
+        { "jp": "かいしゃの しょくどうで ひるごはんを たべます。→ ひるごはんは かいしゃの しょくどうで たべます。", "vi": "Cơm trưa thì tôi ăn ở nhà ăn công ty." },
+        { "jp": "ほけんしょうは わすれないで ください。", "vi": "Thẻ bảo hiểm thì đừng quên mang nhé." }
+      ]
+    },
+    {
+      "pattern": "N (thời gian) までに V",
+      "meaning": "Làm V trước N (thời hạn cuối cùng)",
+      "explanations": [
+        "までに chỉ thời hạn chót mà hành động phải được thực hiện trước hoặc vào lúc đó (hành động xảy ra một lần).",
+        "Phân biệt với まで (Bài 4): hành động hoặc trạng thái kéo dài liên tục cho đến thời điểm đó.",
+        "Ví dụ: 5じまで はたらきます (làm việc liên tục đến 5 giờ) / 5じまでに かえります (về trước 5 giờ)."
+      ],
+      "examples": [
+        { "jp": "かいぎは 5じまでに おわります。", "vi": "Cuộc họp sẽ kết thúc trước 5 giờ." },
+        { "jp": "どようびまでに ほんを かえさなければ なりません。", "vi": "Phải trả sách trước thứ Bảy." },
+        { "jp": "あしたの あさ 9じまでに きて ください。", "vi": "Hãy đến trước 9 giờ sáng mai." }
+      ]
+    }
+  ]
+}
