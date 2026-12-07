@@ -749,6 +749,18 @@
     {"lesson": 16, "masu": "だします", "kanji": "出します", "vi": "lấy ra, nộp, gửi", "group": 1, "forms": {"dict": "だす", "te": "だして", "nai": "ださない", "ta": "だした"}},
     {"lesson": 16, "masu": "おろします", "kanji": "下ろします", "vi": "rút (tiền)", "group": 1, "forms": {"dict": "おろす", "te": "おろして", "nai": "おろさない", "ta": "おろした"}},
     {"lesson": 16, "masu": "やめます", "kanji": "辞めます", "vi": "nghỉ, bỏ (việc)", "group": 2, "forms": {"dict": "やめる", "te": "やめて", "nai": "やめない", "ta": "やめた"}},
-    {"lesson": 16, "masu": "おします", "kanji": "押します", "vi": "bấm, ấn", "group": 1, "forms": {"dict": "おす", "te": "おして", "nai": "おさない", "ta": "おした"}}
+    {"lesson": 16, "masu": "おします", "kanji": "押します", "vi": "bấm, ấn", "group": 1, "forms": {"dict": "おす", "te": "おして", "nai": "おさない", "ta": "おした"}},
+    {"lesson": 17, "masu": "おぼえます", "kanji": "覚えます", "vi": "nhớ, học thuộc", "group": 2, "forms": {"dict": "おぼえる", "te": "おぼえて", "nai": "おぼえない", "ta": "おぼえた"}},
+    {"lesson": 17, "masu": "わすれます", "kanji": "忘れます", "vi": "quên", "group": 2, "forms": {"dict": "わすれる", "te": "わすれて", "nai": "わすれない", "ta": "わすれた"}},
+    {"lesson": 17, "masu": "なくします", "kanji": "", "vi": "làm mất, đánh mất", "group": 1, "forms": {"dict": "なくす", "te": "なくして", "nai": "なくさない", "ta": "なくした"}},
+    {"lesson": 17, "masu": "はらいます", "kanji": "払います", "vi": "trả (tiền)", "group": 1, "exception": "Thể ない: い → わ (はらわない)", "forms": {"dict": "はらう", "te": "はらって", "nai": "はらわない", "ta": "はらった"}},
+    {"lesson": 17, "masu": "かえします", "kanji": "返します", "vi": "trả lại", "group": 1, "forms": {"dict": "かえす", "te": "かえして", "nai": "かえさない", "ta": "かえした"}},
+    {"lesson": 17, "masu": "でかけます", "kanji": "出かけます", "vi": "ra ngoài", "group": 2, "forms": {"dict": "でかける", "te": "でかけて", "nai": "でかけない", "ta": "でかけた"}},
+    {"lesson": 17, "masu": "ぬぎます", "kanji": "脱ぎます", "vi": "cởi (quần áo, giày)", "group": 1, "forms": {"dict": "ぬぐ", "te": "ぬいで", "nai": "ぬがない", "ta": "ぬいだ"}},
+    {"lesson": 17, "masu": "もって いきます", "kanji": "持って 行きます", "vi": "mang đi", "group": 1, "exception": "Chia theo いきます: もって いって, もって いった", "forms": {"dict": "もって いく", "te": "もって いって", "nai": "もって いかない", "ta": "もって いった"}},
+    {"lesson": 17, "masu": "もって きます", "kanji": "持って 来ます", "vi": "mang đến", "group": 3, "exception": "Chia theo きます: もって こない", "forms": {"dict": "もって くる", "te": "もって きて", "nai": "もって こない", "ta": "もって きた"}},
+    {"lesson": 17, "masu": "しんぱいします", "kanji": "心配します", "vi": "lo lắng", "group": 3, "forms": {"dict": "しんぱいする", "te": "しんぱいして", "nai": "しんぱいしない", "ta": "しんぱいした"}},
+    {"lesson": 17, "masu": "ざんぎょうします", "kanji": "残業します", "vi": "làm thêm giờ", "group": 3, "forms": {"dict": "ざんぎょうする", "te": "ざんぎょうして", "nai": "ざんぎょうしない", "ta": "ざんぎょうした"}},
+    {"lesson": 17, "masu": "しゅっちょうします", "kanji": "出張します", "vi": "đi công tác", "group": 3, "forms": {"dict": "しゅっちょうする", "te": "しゅっちょうして", "nai": "しゅっちょうしない", "ta": "しゅっちょうした"}}
   ]
 }

@@ -1,0 +1,365 @@
+{
+  "lesson": 17,
+  "questions": [
+    {
+      "question": "かいます → （　）",
+      "meaning": "Thể ない của かいます (mua)",
+      "options": [
+        "かわない",
+        "かあない",
+        "かいない",
+        "かない"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm I có âm い trước ます: い đổi thành わ rồi thêm ない → かわない."
+    },
+    {
+      "question": "のみます → （　）",
+      "meaning": "Thể ない của のみます (uống)",
+      "options": [
+        "のまない",
+        "のみない",
+        "のむない",
+        "のめない"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm I: み (hàng い) → ま (hàng あ) + ない → のまない."
+    },
+    {
+      "question": "たべます → （　）",
+      "meaning": "Thể ない của たべます (ăn)",
+      "options": [
+        "たべない",
+        "たばない",
+        "たべらない",
+        "たべなない"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm II: bỏ ます, thêm ない → たべない."
+    },
+    {
+      "question": "きます（来ます） → （　）",
+      "meaning": "Thể ない của きます (đến)",
+      "options": [
+        "こない",
+        "きない",
+        "かない",
+        "くない"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm III đặc biệt: きます → こない."
+    },
+    {
+      "question": "あります → （　）",
+      "meaning": "Thể ない của あります (có)",
+      "options": [
+        "ない",
+        "あらない",
+        "ありない",
+        "あない"
+      ],
+      "answer": 0,
+      "explanation": "Ngoại lệ: thể ない của あります là ない."
+    },
+    {
+      "question": "まちます → （　）",
+      "meaning": "Thể ない của まちます (chờ)",
+      "options": [
+        "またない",
+        "まちない",
+        "まつない",
+        "まわない"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm I: ち → た + ない → またない."
+    },
+    {
+      "question": "みます（見ます） → （　）",
+      "meaning": "Thể ない của みます (xem)",
+      "options": [
+        "みない",
+        "まない",
+        "みらない",
+        "めない"
+      ],
+      "answer": 0,
+      "explanation": "みます là nhóm II (ngoại lệ âm hàng い): bỏ ます + ない → みない."
+    },
+    {
+      "question": "かえります（帰ります） → （　）",
+      "meaning": "Thể ない của かえります (về)",
+      "options": [
+        "かえらない",
+        "かえない",
+        "かえりない",
+        "かえわない"
+      ],
+      "answer": 0,
+      "explanation": "かえります là nhóm I: り → ら + ない → かえらない."
+    },
+    {
+      "question": "ここで たばこを（　）で ください。",
+      "meaning": "Xin đừng hút thuốc ở đây.",
+      "options": [
+        "すわない",
+        "すいない",
+        "すあない",
+        "すわなく"
+      ],
+      "answer": 0,
+      "explanation": "V ないで ください: xin đừng làm V. すいます (nhóm I, âm い) → すわない."
+    },
+    {
+      "question": "わたしは だいじょうぶですから、（　）ください。",
+      "meaning": "Tôi không sao nên đừng lo lắng.",
+      "options": [
+        "しんぱいしないで",
+        "しんぱいして",
+        "しんぱいしなくて",
+        "しんぱいしません"
+      ],
+      "answer": 0,
+      "explanation": "V ないで ください dùng để bảo người khác đừng làm gì (ở đây là đừng lo)."
+    },
+    {
+      "question": "たいせつな しりょうですから、（　）ください。",
+      "meaning": "Vì là tài liệu quan trọng nên đừng làm mất.",
+      "options": [
+        "なくさないで",
+        "なくしないで",
+        "なくさなくて",
+        "なくして"
+      ],
+      "answer": 0,
+      "explanation": "なくします là nhóm I (し → さ): なくさない → なくさないで ください."
+    },
+    {
+      "question": "くすりを（　）なりません。",
+      "meaning": "Phải uống thuốc.",
+      "options": [
+        "のまなければ",
+        "のまないで",
+        "のまなくても",
+        "のんで"
+      ],
+      "answer": 0,
+      "explanation": "V なければ なりません: phải làm V. のまない → のまなければ."
+    },
+    {
+      "question": "あしたまでに ほんを（　）なりません。",
+      "meaning": "Phải trả sách trước ngày mai.",
+      "options": [
+        "かえさなければ",
+        "かえしなければ",
+        "かえさなくても",
+        "かえさないで"
+      ],
+      "answer": 0,
+      "explanation": "かえします (nhóm I): かえさない → bỏ い + ければ なりません → かえさなければ なりません."
+    },
+    {
+      "question": "テストが ありますから、この ことばを（　）なりません。",
+      "meaning": "Vì có bài kiểm tra nên phải học thuộc những từ này.",
+      "options": [
+        "おぼえなければ",
+        "おぼえらなければ",
+        "おぼえないで",
+        "おぼえなくても"
+      ],
+      "answer": 0,
+      "explanation": "おぼえます là nhóm II: おぼえない → おぼえなければ なりません (phải nhớ)."
+    },
+    {
+      "question": "くつを ぬがなければ なりませんか。── いいえ、（　）いいです。",
+      "meaning": "Có phải cởi giày không? ── Không, không cởi cũng được.",
+      "options": [
+        "ぬがなくても",
+        "ぬがないで",
+        "ぬがなければ",
+        "ぬいでも"
+      ],
+      "answer": 0,
+      "explanation": "Trả lời phủ định cho ～なければ なりませんか dùng V なくても いいです."
+    },
+    {
+      "question": "あしたは（　）いいです。",
+      "meaning": "Ngày mai không đến cũng được.",
+      "options": [
+        "こなくても",
+        "きなくても",
+        "こないで",
+        "きても"
+      ],
+      "answer": 0,
+      "explanation": "きます → こない → こなくても いいです: không cần đến."
+    },
+    {
+      "question": "どようびは（　）いいです。",
+      "meaning": "Thứ Bảy không cần làm thêm giờ.",
+      "options": [
+        "ざんぎょうしなくても",
+        "ざんぎょうしなければ",
+        "ざんぎょうしないで",
+        "ざんぎょうさなくても"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm III: ざんぎょうします → ざんぎょうしない → ざんぎょうしなくても いいです."
+    },
+    {
+      "question": "パスポートを みせなければ なりませんか。── はい、（　）。",
+      "meaning": "Có phải xuất trình hộ chiếu không? ── Vâng, phải xuất trình.",
+      "options": [
+        "みせなければ なりません",
+        "みせなくても いいです",
+        "みせないで ください",
+        "みせても いいです"
+      ],
+      "answer": 0,
+      "explanation": "Trả lời khẳng định cho câu hỏi ～なければ なりませんか thì lặp lại ～なければ なりません."
+    },
+    {
+      "question": "かいぎは 5じ（　）おわります。",
+      "meaning": "Cuộc họp kết thúc trước 5 giờ.",
+      "options": [
+        "までに",
+        "まで",
+        "から",
+        "に まで"
+      ],
+      "answer": 0,
+      "explanation": "までに chỉ thời hạn chót cho một hành động xảy ra một lần (おわります)."
+    },
+    {
+      "question": "まいにち 9じから 6じ（　）はたらきます。",
+      "meaning": "Hằng ngày tôi làm việc từ 9 giờ đến 6 giờ.",
+      "options": [
+        "まで",
+        "までに",
+        "に",
+        "で"
+      ],
+      "answer": 0,
+      "explanation": "まで: hành động kéo dài liên tục đến thời điểm đó. Không dùng までに."
+    },
+    {
+      "question": "どようび（　）レポートを ださなければ なりません。",
+      "meaning": "Phải nộp báo cáo trước thứ Bảy.",
+      "options": [
+        "までに",
+        "まで",
+        "から",
+        "が"
+      ],
+      "answer": 0,
+      "explanation": "Nộp (だします) là hành động một lần, cần làm xong trước hạn → までに."
+    },
+    {
+      "question": "にもつ（　）ここに おかないで ください。",
+      "meaning": "Hành lý thì xin đừng để ở đây.",
+      "options": [
+        "は",
+        "を",
+        "に",
+        "で"
+      ],
+      "answer": 0,
+      "explanation": "Tân ngữ được đưa lên làm chủ đề thì thay を bằng は."
+    },
+    {
+      "question": "ひるごはん（　）かいしゃの しょくどうで たべます。",
+      "meaning": "Cơm trưa thì tôi ăn ở nhà ăn công ty.",
+      "options": [
+        "は",
+        "で",
+        "に",
+        "が"
+      ],
+      "answer": 0,
+      "explanation": "ひるごはんを たべます → đưa tân ngữ lên đầu làm chủ đề: ひるごはんは ～ たべます."
+    },
+    {
+      "question": "どう しましたか。── のどが（　）、ねつも あります。",
+      "meaning": "Anh bị làm sao? ── Tôi đau họng và cũng bị sốt.",
+      "options": [
+        "いたくて",
+        "いたいで",
+        "いたくても",
+        "いたかった"
+      ],
+      "answer": 0,
+      "explanation": "Nối tính từ い bằng ～くて (Bài 16): いたい → いたくて."
+    },
+    {
+      "question": "かぜですね。きょうは おふろに（　）ください。",
+      "meaning": "Anh bị cảm rồi. Hôm nay đừng tắm bồn nhé.",
+      "options": [
+        "はいらないで",
+        "はいないで",
+        "はいりないで",
+        "はいらなければ"
+      ],
+      "answer": 0,
+      "explanation": "はいります là nhóm I (り → ら): はいらない → はいらないで ください."
+    },
+    {
+      "question": "わたしは あした しゅっちょうしなければ なりません。（　）、パーティーに いけません。",
+      "meaning": "Ngày mai tôi phải đi công tác. Vì thế tôi không đi tiệc được.",
+      "options": [
+        "ですから",
+        "でも",
+        "それから",
+        "そして"
+      ],
+      "answer": 0,
+      "explanation": "ですから: vì thế, do đó – nối nguyên nhân với kết quả."
+    },
+    {
+      "question": "あぶないですから、ここで（　）ください。",
+      "meaning": "Nguy hiểm nên đừng chơi ở đây.",
+      "options": [
+        "あそばないで",
+        "あそびないで",
+        "あそぶないで",
+        "あそばなくて"
+      ],
+      "answer": 0,
+      "explanation": "あそびます (nhóm I): び → ば + ない → あそばない → あそばないで ください."
+    },
+    {
+      "question": "ほけんしょうを（　）いけません。もって きて ください。",
+      "meaning": "Không được quên thẻ bảo hiểm. Hãy mang đến nhé.",
+      "options": [
+        "わすれては",
+        "わすれないで",
+        "わすれなくても",
+        "わすれなければ"
+      ],
+      "answer": 0,
+      "explanation": "V ては いけません (Bài 15): không được làm V. わすれます là nhóm II → わすれて."
+    },
+    {
+      "question": "あしたは でかけますか。── いいえ、あめですから、（　）。",
+      "meaning": "Ngày mai có ra ngoài không? ── Không, vì trời mưa nên tôi không ra ngoài.",
+      "options": [
+        "でかけません",
+        "でかけないで ください",
+        "でかけなければ なりません",
+        "でかけて います"
+      ],
+      "answer": 0,
+      "explanation": "Trả lời phủ định lịch sự ở thể ます: でかけません. でかけます là nhóm II."
+    },
+    {
+      "question": "ここは きんえんです。たばこを（　）ください。",
+      "meaning": "Ở đây cấm hút thuốc. Xin đừng hút thuốc.",
+      "options": [
+        "すわないで",
+        "すって",
+        "すわなくて",
+        "すいないで"
+      ],
+      "answer": 0,
+      "explanation": "きんえん: cấm hút thuốc → yêu cầu đừng hút: すわないで ください."
+    }
+  ]
+}
