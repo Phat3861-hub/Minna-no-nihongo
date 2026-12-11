@@ -1,0 +1,88 @@
+{
+  "lesson": 18,
+  "title": "Thể từ điển, V る ことが できます, しゅみは V る ことです, V る まえに",
+  "points": [
+    {
+      "pattern": "Thể từ điển (V る)",
+      "meaning": "Dạng cơ bản của động từ, được ghi trong từ điển",
+      "explanations": [
+        "Nhóm I: đổi âm hàng い ngay trước ます sang hàng う: かきます → かく, のみます → のむ, まちます → まつ, かえります → かえる, かいます → かう.",
+        "Nhóm II: bỏ ます, thêm る: たべます → たべる, みます → みる, あつめます → あつめる.",
+        "Nhóm III: します → する, きます → くる, うんてんします → うんてんする.",
+        "Thể từ điển là dạng thân mật của thể ます (khẳng định, không quá khứ)."
+      ],
+      "examples": [
+        { "jp": "あらいます → あらう、ひきます → ひく、うたいます → うたう", "vi": "rửa, chơi (đàn), hát" },
+        { "jp": "あそびます → あそぶ、いそぎます → いそぐ、はなします → はなす", "vi": "chơi, vội, nói chuyện" },
+        { "jp": "すてます → すてる、できます → できる、もって きます → もって くる", "vi": "vứt, có thể, mang đến" }
+      ]
+    },
+    {
+      "pattern": "N / V る こと が できます",
+      "meaning": "Có thể / Biết làm N, V (năng lực hoặc khả năng)",
+      "explanations": [
+        "Danh từ chỉ hành động (うんてん, スキー, ダンス…) hoặc ngoại ngữ (にほんご…) đứng trước が できます.",
+        "Với động từ: thêm こと vào sau thể từ điển để danh từ hóa: V る こと が できます.",
+        "Diễn tả năng lực (biết bơi, biết lái xe…) hoặc khả năng trong một hoàn cảnh (ở đây có thể dùng thẻ…)."
+      ],
+      "examples": [
+        { "jp": "ミラーさんは にほんごが できます。", "vi": "Anh Miller biết tiếng Nhật." },
+        { "jp": "わたしは ピアノを ひく ことが できます。", "vi": "Tôi có thể chơi đàn piano." },
+        { "jp": "この ホテルで げんきんで はらう ことが できますか。── いいえ、カードで はらって ください。", "vi": "Ở khách sạn này có thể trả bằng tiền mặt không? ── Không, hãy trả bằng thẻ." }
+      ]
+    },
+    {
+      "pattern": "わたしの しゅみは N / V る こと です",
+      "meaning": "Sở thích của tôi là N / làm V",
+      "explanations": [
+        "Dùng V る こと để nói sở thích cụ thể hơn so với chỉ dùng danh từ.",
+        "しゅみは おんがくです (âm nhạc) → しゅみは おんがくを きく ことです (nghe nhạc) rõ nghĩa hơn."
+      ],
+      "examples": [
+        { "jp": "わたしの しゅみは えです。", "vi": "Sở thích của tôi là tranh." },
+        { "jp": "わたしの しゅみは しゃしんを とる ことです。", "vi": "Sở thích của tôi là chụp ảnh." },
+        { "jp": "しゅみは なんですか。── きってを あつめる ことです。", "vi": "Sở thích của bạn là gì? ── Là sưu tầm tem." }
+      ]
+    },
+    {
+      "pattern": "V1 る / N の / Lượng thời gian まえに、V2",
+      "meaning": "Trước khi V1 / trước N / cách đây (khoảng thời gian), làm V2",
+      "explanations": [
+        "V1 luôn ở thể từ điển, dù V2 ở thì quá khứ hay hiện tại: ねる まえに (trước khi ngủ).",
+        "Danh từ (chỉ hành động/sự kiện) + の まえに: しょくじの まえに (trước bữa ăn).",
+        "Lượng thời gian + まえに (không có の): 3ねん まえに (3 năm trước)."
+      ],
+      "examples": [
+        { "jp": "ねる まえに、にっきを かきます。", "vi": "Trước khi ngủ, tôi viết nhật ký." },
+        { "jp": "しょくじの まえに、てを あらいます。", "vi": "Trước bữa ăn, tôi rửa tay." },
+        { "jp": "たなかさんは 1じかん まえに でかけました。", "vi": "Anh Tanaka đã ra ngoài cách đây 1 tiếng." }
+      ]
+    },
+    {
+      "pattern": "なかなか + V (phủ định)",
+      "meaning": "Mãi mà không… / Khó mà… (không dễ, không như mong đợi)",
+      "explanations": [
+        "なかなか đi với thể phủ định, diễn tả việc khó thực hiện hoặc không diễn ra như mong muốn.",
+        "Thường dùng với các động từ chỉ khả năng như できます, わかります, みつかります…"
+      ],
+      "examples": [
+        { "jp": "にほんでは なかなか うまを みる ことが できません。", "vi": "Ở Nhật khó mà thấy được ngựa." },
+        { "jp": "かんじは なかなか おぼえる ことが できません。", "vi": "Chữ Hán mãi mà không nhớ được." },
+        { "jp": "バスが なかなか きません。", "vi": "Xe buýt mãi mà không đến." }
+      ]
+    },
+    {
+      "pattern": "ぜひ ～たいです / ぜひ ～て ください",
+      "meaning": "Nhất định / Rất muốn… / Nhất định hãy…",
+      "explanations": [
+        "ぜひ nhấn mạnh mong muốn của người nói (～たいです) hoặc lời mời, đề nghị (～て ください).",
+        "Không dùng ぜひ với câu phủ định hay câu chỉ sự việc khách quan."
+      ],
+      "examples": [
+        { "jp": "ぜひ ほっかいどうの ぼくじょうへ いきたいです。", "vi": "Tôi rất muốn đi đến trang trại ở Hokkaido." },
+        { "jp": "ぜひ うちへ あそびに きて ください。", "vi": "Nhất định hãy đến nhà tôi chơi nhé." },
+        { "jp": "へえ、それは おもしろいですね。ぜひ みたいです。", "vi": "Ồ, điều đó thú vị thật. Tôi rất muốn xem." }
+      ]
+    }
+  ]
+}
