@@ -761,6 +761,16 @@
     {"lesson": 17, "masu": "もって きます", "kanji": "持って 来ます", "vi": "mang đến", "group": 3, "exception": "Chia theo きます: もって こない", "forms": {"dict": "もって くる", "te": "もって きて", "nai": "もって こない", "ta": "もって きた"}},
     {"lesson": 17, "masu": "しんぱいします", "kanji": "心配します", "vi": "lo lắng", "group": 3, "forms": {"dict": "しんぱいする", "te": "しんぱいして", "nai": "しんぱいしない", "ta": "しんぱいした"}},
     {"lesson": 17, "masu": "ざんぎょうします", "kanji": "残業します", "vi": "làm thêm giờ", "group": 3, "forms": {"dict": "ざんぎょうする", "te": "ざんぎょうして", "nai": "ざんぎょうしない", "ta": "ざんぎょうした"}},
-    {"lesson": 17, "masu": "しゅっちょうします", "kanji": "出張します", "vi": "đi công tác", "group": 3, "forms": {"dict": "しゅっちょうする", "te": "しゅっちょうして", "nai": "しゅっちょうしない", "ta": "しゅっちょうした"}}
+    {"lesson": 17, "masu": "しゅっちょうします", "kanji": "出張します", "vi": "đi công tác", "group": 3, "forms": {"dict": "しゅっちょうする", "te": "しゅっちょうして", "nai": "しゅっちょうしない", "ta": "しゅっちょうした"}},
+    {"lesson": 18, "masu": "できます", "kanji": "", "vi": "có thể, làm được", "group": 2, "exception": "Âm き thuộc hàng い nhưng là nhóm II", "forms": {"dict": "できる", "te": "できて", "nai": "できない", "ta": "できた"}},
+    {"lesson": 18, "masu": "あらいます", "kanji": "洗います", "vi": "rửa, giặt", "group": 1, "exception": "Thể ない: い → わ (あらわない)", "forms": {"dict": "あらう", "te": "あらって", "nai": "あらわない", "ta": "あらった"}},
+    {"lesson": 18, "masu": "ひきます", "kanji": "弾きます", "vi": "chơi (nhạc cụ)", "group": 1, "forms": {"dict": "ひく", "te": "ひいて", "nai": "ひかない", "ta": "ひいた"}},
+    {"lesson": 18, "masu": "うたいます", "kanji": "歌います", "vi": "hát", "group": 1, "exception": "Thể ない: い → わ (うたわない)", "forms": {"dict": "うたう", "te": "うたって", "nai": "うたわない", "ta": "うたった"}},
+    {"lesson": 18, "masu": "あつめます", "kanji": "集めます", "vi": "sưu tầm, thu thập", "group": 2, "forms": {"dict": "あつめる", "te": "あつめて", "nai": "あつめない", "ta": "あつめた"}},
+    {"lesson": 18, "masu": "すてます", "kanji": "捨てます", "vi": "vứt, bỏ đi", "group": 2, "forms": {"dict": "すてる", "te": "すてて", "nai": "すてない", "ta": "すてた"}},
+    {"lesson": 18, "masu": "かえます", "kanji": "換えます", "vi": "đổi, trao đổi", "group": 2, "exception": "Khác かえります (về, nhóm I)", "forms": {"dict": "かえる", "te": "かえて", "nai": "かえない", "ta": "かえた"}},
+    {"lesson": 18, "masu": "うんてんします", "kanji": "運転します", "vi": "lái (xe)", "group": 3, "forms": {"dict": "うんてんする", "te": "うんてんして", "nai": "うんてんしない", "ta": "うんてんした"}},
+    {"lesson": 18, "masu": "よやくします", "kanji": "予約します", "vi": "đặt chỗ, đặt trước", "group": 3, "forms": {"dict": "よやくする", "te": "よやくして", "nai": "よやくしない", "ta": "よやくした"}},
+    {"lesson": 18, "masu": "けんがくします", "kanji": "見学します", "vi": "tham quan (học hỏi)", "group": 3, "forms": {"dict": "けんがくする", "te": "けんがくして", "nai": "けんがくしない", "ta": "けんがくした"}}
   ]
 }

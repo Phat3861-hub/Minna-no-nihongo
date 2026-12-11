@@ -1,0 +1,365 @@
+{
+  "lesson": 18,
+  "questions": [
+    {
+      "question": "かきます → （　）",
+      "meaning": "Thể từ điển của かきます (viết)",
+      "options": [
+        "かく",
+        "かきる",
+        "かける",
+        "かいる"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm I: き (hàng い) → く (hàng う) → かく."
+    },
+    {
+      "question": "あらいます → （　）",
+      "meaning": "Thể từ điển của あらいます (rửa)",
+      "options": [
+        "あらう",
+        "あらいる",
+        "あらわ",
+        "あらる"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm I: い → う → あらう."
+    },
+    {
+      "question": "まちます → （　）",
+      "meaning": "Thể từ điển của まちます (đợi)",
+      "options": [
+        "まつ",
+        "まちる",
+        "まと",
+        "まてる"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm I: ち → つ → まつ."
+    },
+    {
+      "question": "あそびます → （　）",
+      "meaning": "Thể từ điển của あそびます (chơi)",
+      "options": [
+        "あそぶ",
+        "あそびる",
+        "あそべる",
+        "あそむ"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm I: び → ぶ → あそぶ."
+    },
+    {
+      "question": "かえります（帰ります） → （　）",
+      "meaning": "Thể từ điển của かえります (về)",
+      "options": [
+        "かえる",
+        "かえりる",
+        "かえらる",
+        "かえれる"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm I: り → る → かえる. Chú ý: trùng âm với かえる (換える – đổi, nhóm II)."
+    },
+    {
+      "question": "すてます → （　）",
+      "meaning": "Thể từ điển của すてます (vứt)",
+      "options": [
+        "すてる",
+        "すつ",
+        "すてう",
+        "すとる"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm II: bỏ ます, thêm る → すてる."
+    },
+    {
+      "question": "みます → （　）",
+      "meaning": "Thể từ điển của みます (xem)",
+      "options": [
+        "みる",
+        "む",
+        "みう",
+        "める"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm II: bỏ ます, thêm る → みる."
+    },
+    {
+      "question": "きます（来ます） → （　）",
+      "meaning": "Thể từ điển của きます (đến)",
+      "options": [
+        "くる",
+        "きる",
+        "こる",
+        "く"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm III đặc biệt: きます → くる."
+    },
+    {
+      "question": "うんてんします → （　）",
+      "meaning": "Thể từ điển của うんてんします (lái xe)",
+      "options": [
+        "うんてんする",
+        "うんてんしる",
+        "うんてんす",
+        "うんてんしう"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm III: します → する."
+    },
+    {
+      "question": "いそぎます → （　）",
+      "meaning": "Thể từ điển của いそぎます (vội)",
+      "options": [
+        "いそぐ",
+        "いそぎる",
+        "いそく",
+        "いそげる"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm I: ぎ → ぐ → いそぐ."
+    },
+    {
+      "question": "わたしは ピアノを（　）ことが できます。",
+      "meaning": "Tôi có thể chơi đàn piano.",
+      "options": [
+        "ひく",
+        "ひきます",
+        "ひいて",
+        "ひか"
+      ],
+      "answer": 0,
+      "explanation": "V る ことが できます: động từ trước こと phải ở thể từ điển → ひく."
+    },
+    {
+      "question": "ミラーさんは にほんご（　）できます。",
+      "meaning": "Anh Miller biết tiếng Nhật.",
+      "options": [
+        "が",
+        "を",
+        "に",
+        "で"
+      ],
+      "answer": 0,
+      "explanation": "N が できます: đối tượng của できます đi với が."
+    },
+    {
+      "question": "わたしの しゅみは えを（　）ことです。",
+      "meaning": "Sở thích của tôi là vẽ tranh.",
+      "options": [
+        "かく",
+        "かきます",
+        "かいて",
+        "かか"
+      ],
+      "answer": 0,
+      "explanation": "しゅみは V る ことです → かく ことです."
+    },
+    {
+      "question": "ねる（　）、にっきを かきます。",
+      "meaning": "Trước khi ngủ, tôi viết nhật ký.",
+      "options": [
+        "まえに",
+        "まえの",
+        "あとで",
+        "までに"
+      ],
+      "answer": 0,
+      "explanation": "V る まえに: trước khi làm V."
+    },
+    {
+      "question": "しょくじ（　）まえに、てを あらいます。",
+      "meaning": "Trước bữa ăn, tôi rửa tay.",
+      "options": [
+        "の",
+        "を",
+        "に",
+        "が"
+      ],
+      "answer": 0,
+      "explanation": "Danh từ + の まえに."
+    },
+    {
+      "question": "たなかさんは 3ねん（　）にほんへ きました。",
+      "meaning": "Anh Tanaka đã đến Nhật cách đây 3 năm.",
+      "options": [
+        "まえに",
+        "のまえに",
+        "まえを",
+        "まえで"
+      ],
+      "answer": 0,
+      "explanation": "Lượng thời gian + まえに, không dùng の."
+    },
+    {
+      "question": "にほんへ（　）まえに、にほんごを べんきょうしました。",
+      "meaning": "Trước khi đến Nhật, tôi đã học tiếng Nhật.",
+      "options": [
+        "くる",
+        "きた",
+        "きて",
+        "きます"
+      ],
+      "answer": 0,
+      "explanation": "Dù V2 ở quá khứ, V1 trước まえに vẫn ở thể từ điển → くる."
+    },
+    {
+      "question": "この みせで カードで（　）ことが できますか。",
+      "meaning": "Ở cửa hàng này có thể trả bằng thẻ không?",
+      "options": [
+        "はらう",
+        "はらいます",
+        "はらって",
+        "はらわ"
+      ],
+      "answer": 0,
+      "explanation": "はらいます (nhóm I): い → う → はらう ことが できます."
+    },
+    {
+      "question": "ここで げんきんを ドルに（　）ことが できます。",
+      "meaning": "Ở đây có thể đổi tiền mặt sang đô la.",
+      "options": [
+        "かえる",
+        "かえます",
+        "かえて",
+        "かえりる"
+      ],
+      "answer": 0,
+      "explanation": "かえます (換えます – đổi) là nhóm II → かえる."
+    },
+    {
+      "question": "にほんでは（　）うまを みる ことが できません。",
+      "meaning": "Ở Nhật khó mà nhìn thấy ngựa.",
+      "options": [
+        "なかなか",
+        "ぜひ",
+        "とくに",
+        "もう"
+      ],
+      "answer": 0,
+      "explanation": "なかなか + phủ định: mãi mà không, khó mà không."
+    },
+    {
+      "question": "（　）ほっかいどうの ぼくじょうへ いきたいです。",
+      "meaning": "Tôi rất muốn đi trang trại ở Hokkaido.",
+      "options": [
+        "ぜひ",
+        "なかなか",
+        "あまり",
+        "ぜんぜん"
+      ],
+      "answer": 0,
+      "explanation": "ぜひ ～たいです: nhấn mạnh mong muốn."
+    },
+    {
+      "question": "しゅみは なんですか。── どうぶつの しゃしんを とる ことです。（　）うまの しゃしんです。",
+      "meaning": "Sở thích của bạn là gì? ── Là chụp ảnh động vật. Đặc biệt là ảnh ngựa.",
+      "options": [
+        "とくに",
+        "ぜひ",
+        "なかなか",
+        "まだ"
+      ],
+      "answer": 0,
+      "explanation": "とくに: đặc biệt là."
+    },
+    {
+      "question": "わたしの しゅみは きってを あつめる ことです。──（　）、それは おもしろいですね。",
+      "meaning": "Sở thích của tôi là sưu tầm tem. ── Ồ, thú vị thật nhỉ.",
+      "options": [
+        "へえ",
+        "いいえ",
+        "さあ",
+        "ええと"
+      ],
+      "answer": 0,
+      "explanation": "へえ: thán từ thể hiện sự ngạc nhiên, thích thú."
+    },
+    {
+      "question": "ホテルの へやを（　）。",
+      "meaning": "Tôi đã đặt phòng khách sạn.",
+      "options": [
+        "よやくしました",
+        "けんがくしました",
+        "うんてんしました",
+        "あつめました"
+      ],
+      "answer": 0,
+      "explanation": "よやくします: đặt trước (phòng, vé, chỗ)."
+    },
+    {
+      "question": "あした こうじょうを（　）。",
+      "meaning": "Ngày mai tôi sẽ đi tham quan nhà máy.",
+      "options": [
+        "けんがくします",
+        "よやくします",
+        "うんてんします",
+        "すてます"
+      ],
+      "answer": 0,
+      "explanation": "けんがくします: tham quan để học hỏi (nhà máy, trường…)."
+    },
+    {
+      "question": "ごみは ここに（　）ください。",
+      "meaning": "Hãy vứt rác ở đây.",
+      "options": [
+        "すてて",
+        "すてって",
+        "すって",
+        "すてないで"
+      ],
+      "answer": 0,
+      "explanation": "すてます là nhóm II → thể て: すてて."
+    },
+    {
+      "question": "この プールは 50（　）です。",
+      "meaning": "Hồ bơi này dài 50 mét.",
+      "options": [
+        "メートル",
+        "まい",
+        "かい",
+        "だい"
+      ],
+      "answer": 0,
+      "explanation": "～メートル: ~ mét."
+    },
+    {
+      "question": "カリナさんは うたを（　）ことが できますか。── はい、できます。",
+      "meaning": "Chị Karina có biết hát không? ── Vâng, biết.",
+      "options": [
+        "うたう",
+        "うたいる",
+        "うたえる",
+        "うたって"
+      ],
+      "answer": 0,
+      "explanation": "うたいます (nhóm I): い → う → うたう."
+    },
+    {
+      "question": "くるまの（　）が できますか。",
+      "meaning": "Bạn có biết lái xe ô tô không?",
+      "options": [
+        "うんてん",
+        "うんてんする",
+        "うんてんして",
+        "うんてんします"
+      ],
+      "answer": 0,
+      "explanation": "Danh từ chỉ hành động + が できます: うんてんが できます."
+    },
+    {
+      "question": "かんじは なかなか おぼえる ことが（　）。",
+      "meaning": "Chữ Hán mãi mà không nhớ được.",
+      "options": [
+        "できません",
+        "できます",
+        "できる",
+        "できて"
+      ],
+      "answer": 0,
+      "explanation": "なかなか đi với thể phủ định → できません."
+    }
+  ]
+}
