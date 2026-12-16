@@ -1,0 +1,94 @@
+{
+  "lesson": 19,
+  "title": "Thể た, V た ことが あります, V たり V たり します, ～く／～に なります",
+  "points": [
+    {
+      "pattern": "Thể た (V た)",
+      "meaning": "Dạng quá khứ thân mật của động từ",
+      "explanations": [
+        "Cách chia giống hệt thể て, chỉ đổi て → た, で → だ.",
+        "Nhóm I: かいて → かいた, のんで → のんだ, まって → まった, はなして → はなした, いって → いった (ngoại lệ của いきます).",
+        "Nhóm II: bỏ ます, thêm た: たべます → たべた, みます → みた.",
+        "Nhóm III: します → した, きます → きた, そうじします → そうじした.",
+        "Thể た là dạng thân mật của V ました (khẳng định, quá khứ)."
+      ],
+      "examples": [
+        { "jp": "のぼります → のぼった、とまります → とまった、なります → なった", "vi": "leo, trọ, trở thành" },
+        { "jp": "かきます → かいた、およぎます → およいだ、あそびます → あそんだ", "vi": "viết, bơi, chơi" },
+        { "jp": "ねます → ねた、せんたくします → せんたくした、きます → きた", "vi": "ngủ, giặt, đến" }
+      ]
+    },
+    {
+      "pattern": "V た こと が あります",
+      "meaning": "Đã từng làm V (kinh nghiệm)",
+      "explanations": [
+        "Diễn tả kinh nghiệm đã có trong quá khứ, nói về việc đã từng làm hay chưa.",
+        "Khác với V ました chỉ nói một sự việc xảy ra tại thời điểm cụ thể: きょねん ほっかいどうへ いきました (năm ngoái tôi đã đi Hokkaido).",
+        "Phủ định: V た ことが ありません (chưa từng). Nhấn mạnh: いちども V た ことが ありません (chưa từng lần nào).",
+        "Câu hỏi thường trả lời: はい、あります／いいえ、ありません."
+      ],
+      "examples": [
+        { "jp": "わたしは うまに のった ことが あります。", "vi": "Tôi đã từng cưỡi ngựa." },
+        { "jp": "すもうを みた ことが ありますか。── はい、いちど あります。", "vi": "Bạn đã từng xem sumo chưa? ── Rồi, tôi đã xem một lần." },
+        { "jp": "わたしは いちども ふじさんに のぼった ことが ありません。", "vi": "Tôi chưa từng leo núi Phú Sĩ lần nào." }
+      ]
+    },
+    {
+      "pattern": "V1 たり、V2 たり します",
+      "meaning": "Lúc thì V1, lúc thì V2 / Nào là V1, nào là V2…",
+      "explanations": [
+        "Liệt kê một vài hành động tiêu biểu trong số nhiều hành động (không theo thứ tự thời gian, không liệt kê hết).",
+        "Thì của câu do động từ します ở cuối quyết định: します (hiện tại/tương lai), しました (quá khứ).",
+        "So sánh: V1 て、V2 て (Bài 16) nói các hành động theo đúng thứ tự xảy ra."
+      ],
+      "examples": [
+        { "jp": "にちようびは テニスを したり、えいがを みたり します。", "vi": "Chủ nhật tôi lúc thì chơi tennis, lúc thì xem phim." },
+        { "jp": "きのうは へやを そうじしたり、せんたくしたり しました。", "vi": "Hôm qua tôi đã dọn phòng, giặt quần áo…" },
+        { "jp": "やすみの ひは なにを しますか。── ほんを よんだり、おんがくを きいたり します。", "vi": "Ngày nghỉ bạn làm gì? ── Tôi đọc sách, nghe nhạc…" }
+      ]
+    },
+    {
+      "pattern": "い-adj (～い → ～く) なります / な-adj・N に なります",
+      "meaning": "Trở nên… / Trở thành… (diễn tả sự thay đổi trạng thái)",
+      "explanations": [
+        "Tính từ đuôi い: bỏ い, thêm く: さむい → さむく なります, ねむい → ねむく なります.",
+        "Ngoại lệ: いい → よく なります.",
+        "Tính từ đuôi な và danh từ: thêm に: げんき → げんきに なります, 25さい → 25さいに なります.",
+        "Thường đi với だんだん (dần dần), もうすぐ (sắp)."
+      ],
+      "examples": [
+        { "jp": "だんだん さむく なりますね。", "vi": "Trời dần dần trở nên lạnh nhỉ." },
+        { "jp": "からだの ちょうしが よく なりました。", "vi": "Tình trạng sức khỏe đã trở nên tốt hơn." },
+        { "jp": "にほんごが じょうずに なりました。", "vi": "Tiếng Nhật đã trở nên giỏi hơn." },
+        { "jp": "もうすぐ なつやすみに なります。", "vi": "Sắp đến kỳ nghỉ hè rồi." }
+      ]
+    },
+    {
+      "pattern": "そうですね",
+      "meaning": "Đúng vậy nhỉ / Ừ nhỉ (đồng tình, đồng cảm)",
+      "explanations": [
+        "Dùng khi người nghe đồng tình hoặc đồng cảm với điều người nói vừa nói (người nói thường dùng ～ね).",
+        "Khác với そうですか (Bài 2): dùng khi tiếp nhận một thông tin mới."
+      ],
+      "examples": [
+        { "jp": "さむく なりましたね。── そうですね。", "vi": "Trời đã lạnh rồi nhỉ. ── Ừ nhỉ." },
+        { "jp": "この ケーキ、おいしいですね。── そうですね。", "vi": "Cái bánh này ngon nhỉ. ── Đúng vậy nhỉ." }
+      ]
+    },
+    {
+      "pattern": "Hội thoại: おかげさまで / でも / むりな ダイエット",
+      "meaning": "Một số cách nói trong hội thoại Bài 19",
+      "explanations": [
+        "おかげさまで: dùng khi đáp lại sự quan tâm của người khác (nhờ trời, nhờ ơn anh/chị).",
+        "でも: đứng đầu câu, nghĩa là “nhưng”.",
+        "むりな ダイエットは からだに よくないです: ăn kiêng quá sức không tốt cho cơ thể.",
+        "かんぱい: lời nói khi nâng ly, cạn chén."
+      ],
+      "examples": [
+        { "jp": "おげんきですか。── はい、おかげさまで。", "vi": "Anh có khỏe không? ── Vâng, nhờ trời tôi khỏe." },
+        { "jp": "ダイエットは あしたから します。でも、きょうは たべます。", "vi": "Ăn kiêng thì từ ngày mai. Nhưng hôm nay thì ăn." },
+        { "jp": "むりな ダイエットは からだに よくないですよ。", "vi": "Ăn kiêng quá sức không tốt cho sức khỏe đâu." }
+      ]
+    }
+  ]
+}

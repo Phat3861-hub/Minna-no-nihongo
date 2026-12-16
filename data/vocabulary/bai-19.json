@@ -1,0 +1,32 @@
+{
+  "lesson": 19,
+  "title": "Thể た, kinh nghiệm, sự thay đổi",
+  "words": [
+    { "kana": "[やまに]のぼります", "kanji": "[山に]登ります", "vi": "leo [núi]", "note": "Thể た: のぼった" },
+    { "kana": "[ホテルに]とまります", "kanji": "[ホテルに]泊まります", "vi": "trọ, ở lại [khách sạn]", "note": "Thể た: とまった" },
+    { "kana": "[へやを]そうじします", "kanji": "[部屋を]掃除します", "vi": "dọn dẹp, quét dọn [phòng]" },
+    { "kana": "せんたくします", "kanji": "洗濯します", "vi": "giặt (quần áo)" },
+    { "kana": "なります", "kanji": "", "vi": "trở thành, trở nên", "note": "い-adj: ～く なります; な-adj / N: ～に なります" },
+    { "kana": "ねむい", "kanji": "眠い", "vi": "buồn ngủ" },
+    { "kana": "つよい", "kanji": "強い", "vi": "mạnh, khỏe" },
+    { "kana": "よわい", "kanji": "弱い", "vi": "yếu" },
+    { "kana": "れんしゅう", "kanji": "練習", "vi": "sự luyện tập", "note": "れんしゅう[を]します: luyện tập" },
+    { "kana": "ゴルフ", "kanji": "", "vi": "golf", "note": "ゴルフを します: chơi golf" },
+    { "kana": "すもう", "kanji": "相撲", "vi": "vật sumo", "note": "すもうを します: đấu vật sumo" },
+    { "kana": "おちゃ", "kanji": "お茶", "vi": "trà đạo", "note": "Ở bài này お茶 mang nghĩa trà đạo (茶道)" },
+    { "kana": "ひ", "kanji": "日", "vi": "ngày" },
+    { "kana": "ちょうし", "kanji": "調子", "vi": "tình trạng, trạng thái (sức khỏe, máy móc)", "note": "ちょうしが いい／わるい: tình trạng tốt / không tốt" },
+    { "kana": "いちど", "kanji": "一度", "vi": "một lần" },
+    { "kana": "いちども", "kanji": "一度も", "vi": "chưa lần nào, không lần nào", "note": "Đi với thể phủ định: いちども ～ありません" },
+    { "kana": "だんだん", "kanji": "", "vi": "dần dần" },
+    { "kana": "もうすぐ", "kanji": "", "vi": "sắp sửa, sắp" },
+    { "kana": "おかげさまで", "kanji": "", "vi": "Nhờ trời, nhờ ơn anh/chị (cảm ơn sự quan tâm)" },
+    { "kana": "でも", "kanji": "", "vi": "nhưng, tuy nhiên", "note": "Đứng đầu câu" },
+    { "kana": "かんぱい", "kanji": "乾杯", "vi": "Cạn chén! Nâng ly!" },
+    { "kana": "ダイエット", "kanji": "", "vi": "việc ăn kiêng, giảm cân", "note": "ダイエットを します: ăn kiêng" },
+    { "kana": "むり[な]", "kanji": "無理[な]", "vi": "quá sức, không thể" },
+    { "kana": "からだに いい", "kanji": "体に いい", "vi": "tốt cho sức khỏe" },
+    { "kana": "とうきょうスカイツリー", "kanji": "東京スカイツリー", "vi": "tháp Tokyo Skytree (tháp truyền hình ở Tokyo)" },
+    { "kana": "かつしか ほくさい", "kanji": "葛飾北斎", "vi": "Katsushika Hokusai (họa sĩ tranh khắc gỗ thời Edo, 1760–1849)" }
+  ]
+}

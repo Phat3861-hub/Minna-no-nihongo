@@ -1,0 +1,365 @@
+{
+  "lesson": 19,
+  "questions": [
+    {
+      "question": "かきます → （　）",
+      "meaning": "Thể た của かきます (viết)",
+      "options": [
+        "かいた",
+        "かきた",
+        "かった",
+        "かんだ"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm I: き → いた (giống thể て かいて) → かいた."
+    },
+    {
+      "question": "のみます → （　）",
+      "meaning": "Thể た của のみます (uống)",
+      "options": [
+        "のんだ",
+        "のみた",
+        "のった",
+        "のいだ"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm I: み → んだ → のんだ."
+    },
+    {
+      "question": "のぼります → （　）",
+      "meaning": "Thể た của のぼります (leo)",
+      "options": [
+        "のぼった",
+        "のぼりた",
+        "のぼんだ",
+        "のぼいた"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm I: り → った → のぼった."
+    },
+    {
+      "question": "およぎます → （　）",
+      "meaning": "Thể た của およぎます (bơi)",
+      "options": [
+        "およいだ",
+        "およいた",
+        "およぎた",
+        "およんだ"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm I: ぎ → いだ → およいだ."
+    },
+    {
+      "question": "はなします → （　）",
+      "meaning": "Thể た của はなします (nói chuyện)",
+      "options": [
+        "はなした",
+        "はなしった",
+        "はないた",
+        "はなんだ"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm I: し → した → はなした."
+    },
+    {
+      "question": "いきます → （　）",
+      "meaning": "Thể た của いきます (đi)",
+      "options": [
+        "いった",
+        "いいた",
+        "いきた",
+        "いんだ"
+      ],
+      "answer": 0,
+      "explanation": "Ngoại lệ: いきます → いって → いった."
+    },
+    {
+      "question": "たべます → （　）",
+      "meaning": "Thể た của たべます (ăn)",
+      "options": [
+        "たべた",
+        "たべった",
+        "たんだ",
+        "たべだ"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm II: bỏ ます, thêm た → たべた."
+    },
+    {
+      "question": "みます → （　）",
+      "meaning": "Thể た của みます (xem)",
+      "options": [
+        "みた",
+        "みった",
+        "みんだ",
+        "みいた"
+      ],
+      "answer": 0,
+      "explanation": "みます thuộc nhóm II: bỏ ます, thêm た → みた."
+    },
+    {
+      "question": "きます（来ます） → （　）",
+      "meaning": "Thể た của きます (đến)",
+      "options": [
+        "きた",
+        "こた",
+        "くった",
+        "いた"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm III: きます → きた."
+    },
+    {
+      "question": "そうじします → （　）",
+      "meaning": "Thể た của そうじします (dọn dẹp)",
+      "options": [
+        "そうじした",
+        "そうじすた",
+        "そうじしった",
+        "そうじさた"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm III: します → した → そうじした."
+    },
+    {
+      "question": "あそびます → （　）",
+      "meaning": "Thể た của あそびます (chơi)",
+      "options": [
+        "あそんだ",
+        "あそびた",
+        "あそった",
+        "あそいだ"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm I: び → んだ → あそんだ."
+    },
+    {
+      "question": "まちます → （　）",
+      "meaning": "Thể た của まちます (đợi)",
+      "options": [
+        "まった",
+        "まちた",
+        "まんだ",
+        "まいた"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm I: ち → った → まった."
+    },
+    {
+      "question": "わたしは うまに（　）ことが あります。",
+      "meaning": "Tôi đã từng cưỡi ngựa.",
+      "options": [
+        "のった",
+        "のる",
+        "のって",
+        "のります"
+      ],
+      "answer": 0,
+      "explanation": "V た ことが あります: diễn tả kinh nghiệm → dùng thể た のった."
+    },
+    {
+      "question": "ふじさんに のぼった（　）が ありますか。",
+      "meaning": "Bạn đã từng leo núi Phú Sĩ chưa?",
+      "options": [
+        "こと",
+        "もの",
+        "の",
+        "ところ"
+      ],
+      "answer": 0,
+      "explanation": "Mẫu cố định: V た ことが あります."
+    },
+    {
+      "question": "すもうを みた ことが ありますか。── いいえ、（　）。",
+      "meaning": "Bạn đã từng xem sumo chưa? ── Chưa, tôi chưa từng xem.",
+      "options": [
+        "ありません",
+        "いません",
+        "みません",
+        "しません"
+      ],
+      "answer": 0,
+      "explanation": "Trả lời phủ định của V た ことが ありますか là いいえ、ありません."
+    },
+    {
+      "question": "わたしは（　）にほんの ホテルに とまった ことが ありません。",
+      "meaning": "Tôi chưa từng trọ ở khách sạn Nhật lần nào.",
+      "options": [
+        "いちども",
+        "いちど",
+        "だんだん",
+        "もうすぐ"
+      ],
+      "answer": 0,
+      "explanation": "いちども + phủ định: chưa lần nào."
+    },
+    {
+      "question": "おちゃを ならった ことが ありますか。── はい、（　）あります。",
+      "meaning": "Bạn đã từng học trà đạo chưa? ── Rồi, tôi đã từng một lần.",
+      "options": [
+        "いちど",
+        "いちども",
+        "だんだん",
+        "もうすぐ"
+      ],
+      "answer": 0,
+      "explanation": "いちど: một lần (dùng với câu khẳng định)."
+    },
+    {
+      "question": "きょねん、ほっかいどうへ（　）。",
+      "meaning": "Năm ngoái tôi đã đi Hokkaido.",
+      "options": [
+        "いきました",
+        "いった ことが あります",
+        "いきたり します",
+        "いって います"
+      ],
+      "answer": 0,
+      "explanation": "Có thời điểm cụ thể (きょねん) → nói sự việc quá khứ bằng V ました, không dùng ～た ことが あります."
+    },
+    {
+      "question": "にちようびは テニスを（　）、えいがを みたり します。",
+      "meaning": "Chủ nhật tôi lúc thì chơi tennis, lúc thì xem phim.",
+      "options": [
+        "したり",
+        "して",
+        "した",
+        "する"
+      ],
+      "answer": 0,
+      "explanation": "V1 たり、V2 たり します: liệt kê hành động tiêu biểu → したり."
+    },
+    {
+      "question": "きのうは へやを そうじしたり、せんたくしたり（　）。",
+      "meaning": "Hôm qua tôi đã dọn phòng, giặt quần áo…",
+      "options": [
+        "しました",
+        "します",
+        "したり",
+        "して"
+      ],
+      "answer": 0,
+      "explanation": "Thì quá khứ thể hiện ở động từ cuối câu → しました."
+    },
+    {
+      "question": "やすみの ひは ほんを（　）、おんがくを きいたり します。",
+      "meaning": "Ngày nghỉ tôi đọc sách, nghe nhạc…",
+      "options": [
+        "よんだり",
+        "よみたり",
+        "よったり",
+        "よいだり"
+      ],
+      "answer": 0,
+      "explanation": "よみます → よんだ → よんだり."
+    },
+    {
+      "question": "パーティーで うたを（　）、ダンスを したり しました。",
+      "meaning": "Ở bữa tiệc tôi đã hát, nhảy…",
+      "options": [
+        "うたったり",
+        "うたいたり",
+        "うたんだり",
+        "うたたり"
+      ],
+      "answer": 0,
+      "explanation": "うたいます → うたった → うたったり."
+    },
+    {
+      "question": "あした なにを しますか。── やまに（　）、さんぽしたり します。",
+      "meaning": "Ngày mai bạn làm gì? ── Tôi leo núi, đi dạo…",
+      "options": [
+        "のぼったり",
+        "のぼりたり",
+        "のぼって",
+        "のぼる"
+      ],
+      "answer": 0,
+      "explanation": "のぼります → のぼった → のぼったり."
+    },
+    {
+      "question": "きのうは ともだちと（　）、かいものしたり しました。",
+      "meaning": "Hôm qua tôi đã ăn uống, mua sắm… với bạn.",
+      "options": [
+        "しょくじしたり",
+        "しょくじして",
+        "しょくじしり",
+        "しょくじする"
+      ],
+      "answer": 0,
+      "explanation": "しょくじします → しょくじした → しょくじしたり."
+    },
+    {
+      "question": "だんだん（　）なりますね。",
+      "meaning": "Trời dần dần trở nên lạnh nhỉ.",
+      "options": [
+        "さむく",
+        "さむい",
+        "さむに",
+        "さむいに"
+      ],
+      "answer": 0,
+      "explanation": "い-adj: bỏ い, thêm く → さむく なります."
+    },
+    {
+      "question": "からだの ちょうしが（　）なりました。",
+      "meaning": "Tình trạng sức khỏe đã trở nên tốt hơn.",
+      "options": [
+        "よく",
+        "いく",
+        "いいに",
+        "よい"
+      ],
+      "answer": 0,
+      "explanation": "Ngoại lệ: いい → よく なります."
+    },
+    {
+      "question": "にほんごが じょうず（　）なりました。",
+      "meaning": "Tiếng Nhật đã trở nên giỏi hơn.",
+      "options": [
+        "に",
+        "く",
+        "が",
+        "を"
+      ],
+      "answer": 0,
+      "explanation": "な-adj + に なります: じょうずに なります."
+    },
+    {
+      "question": "らいねん、25さい（　）なります。",
+      "meaning": "Năm sau tôi sẽ 25 tuổi.",
+      "options": [
+        "に",
+        "く",
+        "が",
+        "で"
+      ],
+      "answer": 0,
+      "explanation": "Danh từ + に なります: 25さいに なります."
+    },
+    {
+      "question": "ごはんを たべた あとで、（　）なりました。",
+      "meaning": "Sau khi ăn cơm thì tôi trở nên buồn ngủ.",
+      "options": [
+        "ねむく",
+        "ねむい",
+        "ねむに",
+        "ねむくて"
+      ],
+      "answer": 0,
+      "explanation": "ねむい (い-adj) → ねむく なります."
+    },
+    {
+      "question": "さむく なりましたね。── （　）。",
+      "meaning": "Trời đã lạnh rồi nhỉ. ── Ừ nhỉ.",
+      "options": [
+        "そうですね",
+        "そうですか",
+        "そうです",
+        "そうしましょう"
+      ],
+      "answer": 0,
+      "explanation": "Đồng tình với điều người nói vừa nói (～ね) → そうですね."
+    }
+  ]
+}
