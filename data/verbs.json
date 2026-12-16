@@ -771,6 +771,11 @@
     {"lesson": 18, "masu": "かえます", "kanji": "換えます", "vi": "đổi, trao đổi", "group": 2, "exception": "Khác かえります (về, nhóm I)", "forms": {"dict": "かえる", "te": "かえて", "nai": "かえない", "ta": "かえた"}},
     {"lesson": 18, "masu": "うんてんします", "kanji": "運転します", "vi": "lái (xe)", "group": 3, "forms": {"dict": "うんてんする", "te": "うんてんして", "nai": "うんてんしない", "ta": "うんてんした"}},
     {"lesson": 18, "masu": "よやくします", "kanji": "予約します", "vi": "đặt chỗ, đặt trước", "group": 3, "forms": {"dict": "よやくする", "te": "よやくして", "nai": "よやくしない", "ta": "よやくした"}},
-    {"lesson": 18, "masu": "けんがくします", "kanji": "見学します", "vi": "tham quan (học hỏi)", "group": 3, "forms": {"dict": "けんがくする", "te": "けんがくして", "nai": "けんがくしない", "ta": "けんがくした"}}
+    {"lesson": 18, "masu": "けんがくします", "kanji": "見学します", "vi": "tham quan (học hỏi)", "group": 3, "forms": {"dict": "けんがくする", "te": "けんがくして", "nai": "けんがくしない", "ta": "けんがくした"}},
+    {"lesson": 19, "masu": "のぼります", "kanji": "登ります", "vi": "leo (núi)", "group": 1, "forms": {"dict": "のぼる", "te": "のぼって", "nai": "のぼらない", "ta": "のぼった"}},
+    {"lesson": 19, "masu": "とまります", "kanji": "泊まります", "vi": "trọ, ở lại (khách sạn)", "group": 1, "forms": {"dict": "とまる", "te": "とまって", "nai": "とまらない", "ta": "とまった"}},
+    {"lesson": 19, "masu": "そうじします", "kanji": "掃除します", "vi": "dọn dẹp, quét dọn", "group": 3, "forms": {"dict": "そうじする", "te": "そうじして", "nai": "そうじしない", "ta": "そうじした"}},
+    {"lesson": 19, "masu": "せんたくします", "kanji": "洗濯します", "vi": "giặt (quần áo)", "group": 3, "forms": {"dict": "せんたくする", "te": "せんたくして", "nai": "せんたくしない", "ta": "せんたくした"}},
+    {"lesson": 19, "masu": "なります", "kanji": "", "vi": "trở thành, trở nên", "group": 1, "forms": {"dict": "なる", "te": "なって", "nai": "ならない", "ta": "なった"}}
   ]
 }
