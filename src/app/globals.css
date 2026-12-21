@@ -1900,6 +1900,15 @@ main.site-main {
   padding: 18px;
   box-shadow: var(--shadow-sm);
 }
+.kpanel .grid-nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 10px;
+}
+.kpanel .grid-nav .btn {
+  justify-content: center;
+}
 .vocab-uses {
   margin-top: 14px;
 }

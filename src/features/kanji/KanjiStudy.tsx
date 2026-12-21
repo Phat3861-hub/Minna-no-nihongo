@@ -172,8 +172,29 @@ export default function KanjiStudy({ data, uses }: { data: KanjiData; uses: Reco
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [mode, quiz, sourceCount, order]);
 
+  /* ---------- bảng chữ: chuyển chữ trước / sau ---------- */
+  const gridStep = (d: number) => {
+    const list = deck();
+    const n = list.length;
+    if (!n) return;
+    const i = Math.max(0, list.findIndex((x) => x.id === pickId));
+    setPickId(list[(i + d + n) % n].id);
+  };
+
   useHotkeys(
     (e) => {
+      if (mode === "grid") {
+        const t = e.target as HTMLElement;
+        if (t.closest("input, textarea, select, [contenteditable]")) return;
+        if (e.key === "ArrowRight") {
+          gridStep(1);
+          e.preventDefault();
+        } else if (e.key === "ArrowLeft") {
+          gridStep(-1);
+          e.preventDefault();
+        }
+        return;
+      }
       if (mode !== "cards") return;
       const t = e.target as HTMLElement;
       const onCard = t === document.body || t.classList.contains("flash");
@@ -189,7 +210,7 @@ export default function KanjiStudy({ data, uses }: { data: KanjiData; uses: Reco
       } else if (e.key === "1") mark(false);
       else if (e.key === "2") mark(true);
     },
-    [mode, order, idx, done],
+    [mode, order, idx, done, pickId, sel, onlyNew],
   );
 
   /* ---------- chọn bài ---------- */
@@ -407,19 +428,31 @@ export default function KanjiStudy({ data, uses }: { data: KanjiData; uses: Reco
     const list = deck();
     if (!list.length) return emptyView;
     const cur = (pickId && list.find((x) => x.id === pickId)) || list[0];
+    const curIdx = list.indexOf(cur);
     const isDone = done.has(cur.id);
     const firstOf = new Map(groups.map((g) => [g.items[0]?.id, g.name]));
     return (
       <>
         <div className="kpanel" ref={panelRef} style={{ scrollMarginTop: 80 }}>
+          <Meter label={`Chữ ${curIdx + 1}/${list.length}`} value={(curIdx + 1) / list.length} />
           <KanjiDetail o={cur} rom={rom} uses={uses[cur.char]} />
           <div className="actions">
             <button type="button" className={"btn" + (isDone ? "" : " primary")} onClick={() => toggle(cur.id)}>
               {isDone ? "Bỏ đánh dấu đã thuộc" : "Đánh dấu đã thuộc"}
             </button>
           </div>
+          <div className="nav-pair grid-nav">
+            <button type="button" className="btn" onClick={() => gridStep(-1)} aria-label="Chữ trước" disabled={list.length < 2}>
+              <IconLeft /> Trước
+            </button>
+            <button type="button" className="btn" onClick={() => gridStep(1)} aria-label="Chữ sau" disabled={list.length < 2}>
+              Sau <IconRight />
+            </button>
+          </div>
         </div>
-        <p className="keys">Chạm vào một chữ để xem chi tiết. Ô màu xanh là chữ đã thuộc.</p>
+        <p className="keys">
+          Chạm vào một chữ để xem chi tiết, hoặc bấm Trước / Sau (phím ← →) để chuyển chữ. Ô màu xanh là chữ đã thuộc.
+        </p>
         <div className="kgrid">
           {list.map((o) => {
             const fg = firstOf.get(o.id);
