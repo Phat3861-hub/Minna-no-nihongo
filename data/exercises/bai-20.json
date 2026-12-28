@@ -1,0 +1,367 @@
+{
+  "lesson": 20,
+  "questions": [
+    {
+      "question": "のみます → （　）",
+      "meaning": "Thể thông thường của のみます (uống)",
+      "options": [
+        "のむ",
+        "のみる",
+        "のんだ",
+        "のま"
+      ],
+      "answer": 0,
+      "explanation": "V ます → thể từ điển. Nhóm I: み → む → のむ."
+    },
+    {
+      "question": "いきません → （　）",
+      "meaning": "Thể thông thường của いきません (không đi)",
+      "options": [
+        "いかない",
+        "いきない",
+        "いくない",
+        "いかなかった"
+      ],
+      "answer": 0,
+      "explanation": "V ません → thể ない. Nhóm I: き → か + ない → いかない."
+    },
+    {
+      "question": "かきました → （　）",
+      "meaning": "Thể thông thường của かきました (đã viết)",
+      "options": [
+        "かいた",
+        "かきた",
+        "かった",
+        "かく"
+      ],
+      "answer": 0,
+      "explanation": "V ました → thể た: かいた."
+    },
+    {
+      "question": "たべませんでした → （　）",
+      "meaning": "Thể thông thường của たべませんでした (đã không ăn)",
+      "options": [
+        "たべなかった",
+        "たべないだった",
+        "たべない",
+        "たべなくた"
+      ],
+      "answer": 0,
+      "explanation": "V ませんでした → thể ない, đổi ない → なかった: たべなかった."
+    },
+    {
+      "question": "いります（要ります） → （　）",
+      "meaning": "Thể thông thường của いります（要ります） (cần)",
+      "options": [
+        "いる",
+        "いりる",
+        "いるだ",
+        "いりた"
+      ],
+      "answer": 0,
+      "explanation": "いります (cần) thuộc nhóm I: り → る → いる."
+    },
+    {
+      "question": "いりません（要りません） → （　）",
+      "meaning": "Thể thông thường của いりません（要りません） (không cần)",
+      "options": [
+        "いらない",
+        "いない",
+        "いりない",
+        "いるない"
+      ],
+      "answer": 0,
+      "explanation": "いります (cần) thuộc nhóm I: り → ら + ない → いらない. いない là phủ định của います."
+    },
+    {
+      "question": "ありません → （　）",
+      "meaning": "Thể thông thường của ありません (không có)",
+      "options": [
+        "ない",
+        "あらない",
+        "ありない",
+        "あるない"
+      ],
+      "answer": 0,
+      "explanation": "Ngoại lệ: ありません → ない."
+    },
+    {
+      "question": "ありませんでした → （　）",
+      "meaning": "Thể thông thường của ありませんでした (đã không có)",
+      "options": [
+        "なかった",
+        "あらなかった",
+        "なくだった",
+        "ないだった"
+      ],
+      "answer": 0,
+      "explanation": "ありません → ない, quá khứ → なかった."
+    },
+    {
+      "question": "しらべます → （　）",
+      "meaning": "Thể thông thường của しらべます (tra cứu)",
+      "options": [
+        "しらべる",
+        "しらぶ",
+        "しらべ",
+        "しらべう"
+      ],
+      "answer": 0,
+      "explanation": "しらべます thuộc nhóm II: bỏ ます, thêm る → しらべる."
+    },
+    {
+      "question": "しゅうりしました → （　）",
+      "meaning": "Thể thông thường của しゅうりしました (đã sửa chữa)",
+      "options": [
+        "しゅうりした",
+        "しゅうりする",
+        "しゅうりしった",
+        "しゅうりすた"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm III: しました → した."
+    },
+    {
+      "question": "きません（来ません） → （　）",
+      "meaning": "Thể thông thường của きません（来ません） (không đến)",
+      "options": [
+        "こない",
+        "きない",
+        "くない",
+        "くるない"
+      ],
+      "answer": 0,
+      "explanation": "Nhóm III: きます (đến) → こない."
+    },
+    {
+      "question": "いそがしいです → （　）",
+      "meaning": "Thể thông thường của いそがしいです (bận)",
+      "options": [
+        "いそがしい",
+        "いそがしいだ",
+        "いそがしだ",
+        "いそがしく"
+      ],
+      "answer": 0,
+      "explanation": "Tính từ đuôi い: chỉ bỏ です, không thêm だ."
+    },
+    {
+      "question": "あつくなかったです → （　）",
+      "meaning": "Thể thông thường của あつくなかったです (đã không nóng)",
+      "options": [
+        "あつくなかった",
+        "あつくないだった",
+        "あついじゃ なかった",
+        "あつくなかっただ"
+      ],
+      "answer": 0,
+      "explanation": "Tính từ đuôi い: chỉ bỏ です → あつくなかった."
+    },
+    {
+      "question": "よかったです → （　）",
+      "meaning": "Thể thông thường của よかったです (đã tốt)",
+      "options": [
+        "よかった",
+        "いかった",
+        "よかっただ",
+        "いいだった"
+      ],
+      "answer": 0,
+      "explanation": "いい chia quá khứ là よかった; thể thông thường chỉ bỏ です."
+    },
+    {
+      "question": "きれいじゃ ありません → （　）",
+      "meaning": "Thể thông thường của きれいじゃ ありません (không đẹp)",
+      "options": [
+        "きれいじゃ ない",
+        "きれくない",
+        "きれいくない",
+        "きれいない"
+      ],
+      "answer": 0,
+      "explanation": "きれい là tính từ đuôi な: じゃ ありません → じゃ ない."
+    },
+    {
+      "question": "あめでした → （　）",
+      "meaning": "Thể thông thường của あめでした (trời đã mưa)",
+      "options": [
+        "あめだった",
+        "あめだ",
+        "あめかった",
+        "あめでした"
+      ],
+      "answer": 0,
+      "explanation": "Danh từ: でした → だった."
+    },
+    {
+      "question": "あした いっしょに えいがを（　）？ ── うん、いいね。",
+      "meaning": "Ngày mai cùng xem phim không? ── Ừ, hay đấy.",
+      "options": [
+        "みない",
+        "みなかった",
+        "みた",
+        "みて"
+      ],
+      "answer": 0,
+      "explanation": "Rủ rê thân mật: いっしょに V ませんか → いっしょに V ない？"
+    },
+    {
+      "question": "コーヒー、のむ？ ── （　）、のむ。",
+      "meaning": "Uống cà phê không? ── Ừ, uống.",
+      "options": [
+        "うん",
+        "ううん",
+        "いいえ",
+        "けど"
+      ],
+      "answer": 0,
+      "explanation": "うん là cách nói thân mật của はい."
+    },
+    {
+      "question": "ビザが いる？ ── （　）、いらない。",
+      "meaning": "Có cần visa không? ── Không, không cần.",
+      "options": [
+        "ううん",
+        "うん",
+        "はい",
+        "けど"
+      ],
+      "answer": 0,
+      "explanation": "ううん là cách nói thân mật của いいえ. Phía sau là phủ định いらない."
+    },
+    {
+      "question": "こんばん（　）？ ── うん、ひまだよ。",
+      "meaning": "Tối nay rảnh không? ── Ừ, rảnh.",
+      "options": [
+        "ひま",
+        "ひまだ",
+        "ひまい",
+        "ひまだか"
+      ],
+      "answer": 0,
+      "explanation": "Câu hỏi thân mật kết thúc bằng tính từ đuôi な／danh từ: bỏ だ → ひま？"
+    },
+    {
+      "question": "きのう しゅくだいを した？ ── ううん、（　）。",
+      "meaning": "Hôm qua làm bài tập chưa? ── Không, tớ đã không làm.",
+      "options": [
+        "しなかった",
+        "した",
+        "しない",
+        "しました"
+      ],
+      "answer": 0,
+      "explanation": "Hỏi quá khứ, trả lời phủ định → しなかった."
+    },
+    {
+      "question": "この カレーは からい（　）、おいしい。",
+      "meaning": "Món cà ri này cay nhưng ngon.",
+      "options": [
+        "けど",
+        "から",
+        "だけど",
+        "まで"
+      ],
+      "answer": 0,
+      "explanation": "けど = が (nhưng). Trước けど, tính từ đuôi い không thêm だ (sai: からいだけど)."
+    },
+    {
+      "question": "にほんごは すき（　）、かんじは きらいだ。",
+      "meaning": "Tôi thích tiếng Nhật nhưng ghét chữ Hán.",
+      "options": [
+        "だけど",
+        "けど",
+        "だから",
+        "いけど"
+      ],
+      "answer": 0,
+      "explanation": "Trước けど, tính từ đuôi な và danh từ phải có だ → すきだけど."
+    },
+    {
+      "question": "わたしは ほっかいどうへ いった ことが（　）。",
+      "hint": "Thể thông thường của ありません",
+      "meaning": "Tôi chưa từng đi Hokkaido.",
+      "options": [
+        "ない",
+        "ある",
+        "いない",
+        "あらない"
+      ],
+      "answer": 0,
+      "explanation": "V た ことが ありません → V た ことが ない."
+    },
+    {
+      "question": "あした びょういんへ いかなければ（　）。",
+      "meaning": "Ngày mai tôi phải đi bệnh viện.",
+      "options": [
+        "ならない",
+        "なりない",
+        "なる",
+        "ならなかった"
+      ],
+      "answer": 0,
+      "explanation": "V なければ なりません → V なければ ならない."
+    },
+    {
+      "question": "ミラーさんは いま でんわを（　）。",
+      "meaning": "Anh Miller bây giờ đang gọi điện thoại.",
+      "options": [
+        "かけて いる",
+        "かけて ある",
+        "かけるいる",
+        "かけ いる"
+      ],
+      "answer": 0,
+      "explanation": "V て います → V て いる."
+    },
+    {
+      "question": "ちょっと はさみを（　）。── うん、いいよ。",
+      "meaning": "Cho tớ mượn cái kéo một chút. ── Ừ, được.",
+      "options": [
+        "かして",
+        "かす",
+        "かした",
+        "かさない"
+      ],
+      "answer": 0,
+      "explanation": "Nhờ vả thân mật: V て ください → V て."
+    },
+    {
+      "question": "こばやしくん、なつやすみは くにへ かえる（　）？",
+      "meaning": "Kobayashi, nghỉ hè cậu về quê à?",
+      "options": [
+        "の",
+        "を",
+        "だ",
+        "に"
+      ],
+      "answer": 0,
+      "explanation": "V thể thông thường + の？: câu hỏi thân mật, tìm lời giải thích."
+    },
+    {
+      "question": "（　）、いっしょに いかない？",
+      "hint": "Lời mời nhẹ nhàng",
+      "meaning": "Nếu được thì cùng đi không?",
+      "options": [
+        "よかったら",
+        "おかげさまで",
+        "ううん",
+        "みんなで"
+      ],
+      "answer": 0,
+      "explanation": "よかったら: nếu được thì, dùng mở đầu lời mời."
+    },
+    {
+      "question": "おなかが すいた？ ── ううん、おなかが（　）。",
+      "meaning": "Đói chưa? ── Không, tớ no rồi.",
+      "options": [
+        "いっぱい",
+        "いちど",
+        "いろいろ",
+        "すいた"
+      ],
+      "answer": 0,
+      "explanation": "おなかが いっぱい（です）: no bụng."
+    }
+  ]
+}

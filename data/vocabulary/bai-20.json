@@ -1,0 +1,28 @@
+{
+  "lesson": 20,
+  "title": "Thể thông thường, cách nói thân mật",
+  "words": [
+    { "kana": "[ビザが]いります", "kanji": "[ビザが]要ります", "vi": "cần [visa]", "note": "Động từ nhóm I: いる, いらない. Dùng với trợ từ が" },
+    { "kana": "しらべます", "kanji": "調べます", "vi": "tìm hiểu, tra cứu, điều tra", "note": "Động từ nhóm II: しらべる" },
+    { "kana": "しゅうりします", "kanji": "修理します", "vi": "sửa chữa" },
+    { "kana": "ぼく", "kanji": "僕", "vi": "tôi, tớ", "note": "Cách nói thân mật của わたし, nam giới dùng" },
+    { "kana": "きみ", "kanji": "君", "vi": "cậu, em", "note": "Cách nói thân mật của あなた, dùng với người ngang hàng hoặc ít tuổi hơn" },
+    { "kana": "～くん", "kanji": "～君", "vi": "cậu ~, em ~", "note": "Cách gọi thân mật của ～さん, thường dùng cho nam: こばやしくん" },
+    { "kana": "うん", "kanji": "", "vi": "ừ, có", "note": "Cách nói thân mật của はい" },
+    { "kana": "ううん", "kanji": "", "vi": "không", "note": "Cách nói thân mật của いいえ" },
+    { "kana": "ことば", "kanji": "言葉", "vi": "từ, lời nói, ngôn ngữ" },
+    { "kana": "きもの", "kanji": "着物", "vi": "kimono (trang phục truyền thống Nhật Bản)" },
+    { "kana": "ビザ", "kanji": "", "vi": "visa, thị thực" },
+    { "kana": "はじめ", "kanji": "始め", "vi": "đầu, ban đầu", "note": "7がつの はじめ: đầu tháng 7" },
+    { "kana": "おわり", "kanji": "終わり", "vi": "cuối, kết thúc", "note": "7がつの おわり: cuối tháng 7" },
+    { "kana": "こっち", "kanji": "", "vi": "phía này, chỗ này", "note": "Cách nói thân mật của こちら" },
+    { "kana": "そっち", "kanji": "", "vi": "phía đó, chỗ đó", "note": "Cách nói thân mật của そちら" },
+    { "kana": "あっち", "kanji": "", "vi": "phía kia, chỗ kia", "note": "Cách nói thân mật của あちら" },
+    { "kana": "どっち", "kanji": "", "vi": "phía nào, cái nào (trong hai cái)", "note": "Cách nói thân mật của どちら" },
+    { "kana": "みんなで", "kanji": "", "vi": "mọi người cùng nhau" },
+    { "kana": "～けど", "kanji": "", "vi": "~ nhưng", "note": "Cách nói thân mật của ～が" },
+    { "kana": "おなかが いっぱいです", "kanji": "", "vi": "(tôi) no rồi", "note": "Nói thân mật: おなかが いっぱい（だ）" },
+    { "kana": "よかったら", "kanji": "", "vi": "nếu bạn thích, nếu được thì" },
+    { "kana": "いろいろ", "kanji": "", "vi": "nhiều thứ, đủ loại" }
+  ]
+}

@@ -776,6 +776,9 @@
     {"lesson": 19, "masu": "とまります", "kanji": "泊まります", "vi": "trọ, ở lại (khách sạn)", "group": 1, "forms": {"dict": "とまる", "te": "とまって", "nai": "とまらない", "ta": "とまった"}},
     {"lesson": 19, "masu": "そうじします", "kanji": "掃除します", "vi": "dọn dẹp, quét dọn", "group": 3, "forms": {"dict": "そうじする", "te": "そうじして", "nai": "そうじしない", "ta": "そうじした"}},
     {"lesson": 19, "masu": "せんたくします", "kanji": "洗濯します", "vi": "giặt (quần áo)", "group": 3, "forms": {"dict": "せんたくする", "te": "せんたくして", "nai": "せんたくしない", "ta": "せんたくした"}},
-    {"lesson": 19, "masu": "なります", "kanji": "", "vi": "trở thành, trở nên", "group": 1, "forms": {"dict": "なる", "te": "なって", "nai": "ならない", "ta": "なった"}}
+    {"lesson": 19, "masu": "なります", "kanji": "", "vi": "trở thành, trở nên", "group": 1, "forms": {"dict": "なる", "te": "なって", "nai": "ならない", "ta": "なった"}},
+    {"lesson": 20, "masu": "いります", "kanji": "要ります", "vi": "cần", "group": 1, "exception": "Thể từ điển いる trông giống います (nhóm II) nhưng là nhóm I", "forms": {"dict": "いる", "te": "いって", "nai": "いらない", "ta": "いった"}},
+    {"lesson": 20, "masu": "しらべます", "kanji": "調べます", "vi": "tìm hiểu, tra cứu, điều tra", "group": 2, "forms": {"dict": "しらべる", "te": "しらべて", "nai": "しらべない", "ta": "しらべた"}},
+    {"lesson": 20, "masu": "しゅうりします", "kanji": "修理します", "vi": "sửa chữa", "group": 3, "forms": {"dict": "しゅうりする", "te": "しゅうりして", "nai": "しゅうりしない", "ta": "しゅうりした"}}
   ]
 }
