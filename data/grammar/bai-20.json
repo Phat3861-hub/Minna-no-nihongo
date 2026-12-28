@@ -1,0 +1,147 @@
+{
+  "lesson": 20,
+  "title": "Thể lịch sự và thể thông thường, hội thoại thân mật",
+  "points": [
+    {
+      "pattern": "Thể lịch sự (です／ます) và thể thông thường (ふつうけい)",
+      "meaning": "Hai kiểu nói trong tiếng Nhật: lịch sự và thân mật",
+      "explanations": [
+        "Thể lịch sự (có です／ます ở cuối câu): dùng được ở mọi nơi, với mọi người. Dùng khi nói với người mới gặp, người trên, hoặc người không thân.",
+        "Thể thông thường: dùng khi nói với bạn thân, đồng nghiệp thân, người trong gia đình.",
+        "Nếu không chắc mối quan hệ đã đủ thân, hãy dùng thể lịch sự. Dùng nhầm thể thông thường có thể bị coi là thất lễ.",
+        "Trong văn viết: thư từ thường dùng thể lịch sự; nhật ký, báo chí, luận văn thường dùng thể thông thường."
+      ],
+      "examples": [
+        { "jp": "あした とうきょうへ いきます。→ あした とうきょうへ いく。", "vi": "Ngày mai tôi đi Tokyo. (lịch sự → thân mật)" },
+        { "jp": "まいにち いそがしいです。→ まいにち いそがしい。", "vi": "Ngày nào tôi cũng bận. (lịch sự → thân mật)" },
+        { "jp": "すもうが すきです。→ すもうが すきだ。", "vi": "Tôi thích sumo. (lịch sự → thân mật)" }
+      ]
+    },
+    {
+      "pattern": "Thể thông thường của động từ: V る／V ない／V た／V なかった",
+      "meaning": "Làm / không làm / đã làm / đã không làm (thân mật)",
+      "explanations": [
+        "V ます → thể từ điển: かきます → かく.",
+        "V ません → thể ない: かきません → かかない.",
+        "V ました → thể た: かきました → かいた.",
+        "V ませんでした → thể ない, đổi ない → なかった: かきませんでした → かかなかった.",
+        "Ngoại lệ: あります → ある, ありません → ない, ありました → あった, ありませんでした → なかった (không nói あらない)."
+      ],
+      "examples": [
+        { "jp": "いります → いる、いらない、いった、いらなかった", "vi": "cần, không cần, đã cần, đã không cần" },
+        { "jp": "しらべます → しらべる、しらべない、しらべた、しらべなかった", "vi": "tra cứu, không tra, đã tra, đã không tra" },
+        { "jp": "しゅうりします → しゅうりする、しゅうりしない、しゅうりした、しゅうりしなかった", "vi": "sửa, không sửa, đã sửa, đã không sửa" },
+        { "jp": "きのう しんぶんを よまなかった。", "vi": "Hôm qua tôi đã không đọc báo." }
+      ]
+    },
+    {
+      "pattern": "Thể thông thường của い-adj: bỏ です",
+      "meaning": "～い／～くない／～かった／～くなかった",
+      "explanations": [
+        "Chỉ cần bỏ です: あついです → あつい, あつくないです → あつくない, あつかったです → あつかった, あつくなかったです → あつくなかった.",
+        "Tuyệt đối không thêm だ sau tính từ đuôi い (sai: あついだ).",
+        "いい chia bất quy tắc: いい → よくない → よかった → よくなかった.",
+        "V たい cũng chia như tính từ đuôi い: いきたいです → いきたい, いきたくないです → いきたくない."
+      ],
+      "examples": [
+        { "jp": "きょうは さむい。", "vi": "Hôm nay lạnh." },
+        { "jp": "きのうの テストは むずかしくなかった。", "vi": "Bài kiểm tra hôm qua không khó." },
+        { "jp": "きものを きたい。", "vi": "Tôi muốn mặc kimono." }
+      ]
+    },
+    {
+      "pattern": "Thể thông thường của な-adj / N: ～だ",
+      "meaning": "～だ／～じゃ ない／～だった／～じゃ なかった",
+      "explanations": [
+        "です → だ: あめです → あめだ, きれいです → きれいだ.",
+        "じゃ ありません → じゃ ない (văn viết: では ない).",
+        "でした → だった.",
+        "じゃ ありませんでした → じゃ なかった (văn viết: では なかった).",
+        "Chú ý: きれい, きらい là tính từ đuôi な nên chia theo cách này: きれいじゃ ない (không phải きれくない)."
+      ],
+      "examples": [
+        { "jp": "きょうは あめだ。", "vi": "Hôm nay trời mưa." },
+        { "jp": "この まちは しずかじゃ ない。", "vi": "Thị trấn này không yên tĩnh." },
+        { "jp": "きのうは やすみだった。", "vi": "Hôm qua là ngày nghỉ." },
+        { "jp": "その えいがは ゆうめいじゃ なかった。", "vi": "Bộ phim đó đã không nổi tiếng." }
+      ]
+    },
+    {
+      "pattern": "Thể thông thường của các mẫu câu đã học",
+      "meaning": "Chỉ đổi phần cuối câu sang thể thông thường",
+      "explanations": [
+        "V て ください → V て (V て くれ nghe mạnh, chủ yếu nam giới dùng).",
+        "V て います → V て いる; V て いません → V て いない.",
+        "V ても いいです → V ても いい; V なくても いいです → V なくても いい.",
+        "V なければ なりません → V なければ ならない.",
+        "V る ことが できます → V る ことが できる.",
+        "V た ことが あります → V た ことが ある; V た ことが ありません → V た ことが ない."
+      ],
+      "examples": [
+        { "jp": "いま ことばの いみを しらべて いる。", "vi": "Bây giờ tôi đang tra nghĩa của từ." },
+        { "jp": "あした はやく おきなければ ならない。", "vi": "Ngày mai tôi phải dậy sớm." },
+        { "jp": "ふじさんに のぼった ことが ない。", "vi": "Tôi chưa từng leo núi Phú Sĩ." },
+        { "jp": "パスポートを みせなくても いい。", "vi": "Không cần cho xem hộ chiếu cũng được." }
+      ]
+    },
+    {
+      "pattern": "Câu hỏi thân mật: bỏ か, lên giọng cuối câu",
+      "meaning": "…à? / …không? — うん (ừ) / ううん (không)",
+      "explanations": [
+        "Bỏ trợ từ か và lên giọng ở cuối câu: のみますか → のむ？",
+        "Câu hỏi kết thúc bằng danh từ hoặc tính từ đuôi な: bỏ luôn だ: ひまですか → ひま？ (không nói ひまだ？)",
+        "はい → うん, いいえ → ううん.",
+        "Trả lời khẳng định với N／な-adj: nói ～だ nghe hơi cứng nên thường bỏ だ hoặc thêm trợ từ cuối câu cho mềm: うん、ひま。／うん、ひまだ。／うん、ひまだよ。",
+        "なんですか → なに？; どうですか → どう？"
+      ],
+      "examples": [
+        { "jp": "コーヒー、のむ？ ── うん、のむ。", "vi": "Uống cà phê không? ── Ừ, uống." },
+        { "jp": "こんばん ひま？ ── ううん、ひまじゃ ない。", "vi": "Tối nay rảnh không? ── Không, không rảnh." },
+        { "jp": "ビザが いる？ ── ううん、いらない。", "vi": "Có cần visa không? ── Không, không cần." }
+      ]
+    },
+    {
+      "pattern": "Lược bỏ trợ từ (は、が、を、へ) và い trong V て いる",
+      "meaning": "Cách nói ngắn gọn trong hội thoại thân mật",
+      "explanations": [
+        "Nếu nghĩa vẫn rõ, các trợ từ は, が, を, へ thường được lược bỏ: ごはん[を] たべる？",
+        "Các trợ từ で, に, から, まで, と… thường không lược bỏ vì bỏ đi sẽ khó hiểu nghĩa.",
+        "Trong V て いる, âm い hay được bỏ: よんで いる → よんでる, もって いない → もってない."
+      ],
+      "examples": [
+        { "jp": "あした きょうと[へ] いかない？", "vi": "Ngày mai đi Kyoto không?" },
+        { "jp": "この りんご[は] おいしいね。", "vi": "Táo này ngon nhỉ." },
+        { "jp": "そこに はさみ[が] ある？", "vi": "Ở đó có kéo không?" },
+        { "jp": "じしょ、もって[い]る？ ── ううん、もって[い]ない。", "vi": "Có từ điển không? ── Không, không có." }
+      ]
+    },
+    {
+      "pattern": "Câu 1 けど、Câu 2",
+      "meaning": "…, nhưng… (thân mật của ～が)",
+      "explanations": [
+        "けど có chức năng giống が (nối hai vế trái ngược hoặc mở đầu câu chuyện), hay dùng trong hội thoại.",
+        "Trước けど trong lối nói thân mật dùng thể thông thường. Với danh từ và tính từ đuôi な phải có だ: すきだけど, あめだけど."
+      ],
+      "examples": [
+        { "jp": "その カレー、おいしい？ ── うん、からいけど、おいしい。", "vi": "Món cà ri đó ngon không? ── Ừ, cay nhưng ngon." },
+        { "jp": "すもうの チケットが あるけど、いっしょに いかない？", "vi": "Tớ có vé xem sumo, cùng đi không?" },
+        { "jp": "くにへ かえりたいけど、おかねが ない。", "vi": "Tớ muốn về nước nhưng không có tiền." }
+      ]
+    },
+    {
+      "pattern": "Hội thoại: ～の？ / どう しようかな / よかったら",
+      "meaning": "Một số cách nói trong hội thoại Bài 20",
+      "explanations": [
+        "～の？: đặt sau thể thông thường để hỏi thân mật, tìm lời giải thích: くにへ かえるの？ (cậu về nước à?), どう するの？ (cậu sẽ làm gì?).",
+        "どう しようかな: “làm gì bây giờ nhỉ”, nói khi đang phân vân.",
+        "よかったら: “nếu được thì”, dùng mở đầu lời mời một cách nhẹ nhàng.",
+        "いっしょに V ない？: rủ rê thân mật của いっしょに V ませんか (Bài 6)."
+      ],
+      "examples": [
+        { "jp": "なつやすみは くにへ かえるの？ ── ううん、かえらない。", "vi": "Nghỉ hè cậu về nước à? ── Không, tớ không về." },
+        { "jp": "きみは どう するの？ ── どう しようかな。", "vi": "Cậu sẽ làm gì? ── Làm gì bây giờ nhỉ." },
+        { "jp": "よかったら、みんなで ふじさんに のぼらない？", "vi": "Nếu được thì mọi người cùng leo núi Phú Sĩ không?" }
+      ]
+    }
+  ]
+}
