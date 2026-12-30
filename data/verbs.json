@@ -779,6 +779,14 @@
     {"lesson": 19, "masu": "なります", "kanji": "", "vi": "trở thành, trở nên", "group": 1, "forms": {"dict": "なる", "te": "なって", "nai": "ならない", "ta": "なった"}},
     {"lesson": 20, "masu": "いります", "kanji": "要ります", "vi": "cần", "group": 1, "exception": "Thể từ điển いる trông giống います (nhóm II) nhưng là nhóm I", "forms": {"dict": "いる", "te": "いって", "nai": "いらない", "ta": "いった"}},
     {"lesson": 20, "masu": "しらべます", "kanji": "調べます", "vi": "tìm hiểu, tra cứu, điều tra", "group": 2, "forms": {"dict": "しらべる", "te": "しらべて", "nai": "しらべない", "ta": "しらべた"}},
-    {"lesson": 20, "masu": "しゅうりします", "kanji": "修理します", "vi": "sửa chữa", "group": 3, "forms": {"dict": "しゅうりする", "te": "しゅうりして", "nai": "しゅうりしない", "ta": "しゅうりした"}}
+    {"lesson": 20, "masu": "しゅうりします", "kanji": "修理します", "vi": "sửa chữa", "group": 3, "forms": {"dict": "しゅうりする", "te": "しゅうりして", "nai": "しゅうりしない", "ta": "しゅうりした"}},
+    {"lesson": 21, "masu": "おもいます", "kanji": "思います", "vi": "nghĩ, cho rằng", "group": 1, "exception": "Thể ない: い → わ (おもわない)", "forms": {"dict": "おもう", "te": "おもって", "nai": "おもわない", "ta": "おもった"}},
+    {"lesson": 21, "masu": "いいます", "kanji": "言います", "vi": "nói", "group": 1, "exception": "Thể ない: い → わ (いわない). Thể て いって giống いきます", "forms": {"dict": "いう", "te": "いって", "nai": "いわない", "ta": "いった"}},
+    {"lesson": 21, "masu": "かちます", "kanji": "勝ちます", "vi": "thắng", "group": 1, "forms": {"dict": "かつ", "te": "かって", "nai": "かたない", "ta": "かった"}},
+    {"lesson": 21, "masu": "まけます", "kanji": "負けます", "vi": "thua", "group": 2, "forms": {"dict": "まける", "te": "まけて", "nai": "まけない", "ta": "まけた"}},
+    {"lesson": 21, "masu": "やくに たちます", "kanji": "役に 立ちます", "vi": "có ích, giúp ích", "group": 1, "forms": {"dict": "やくに たつ", "te": "やくに たって", "nai": "やくに たたない", "ta": "やくに たった"}},
+    {"lesson": 21, "masu": "うごきます", "kanji": "動きます", "vi": "chuyển động, hoạt động", "group": 1, "forms": {"dict": "うごく", "te": "うごいて", "nai": "うごかない", "ta": "うごいた"}},
+    {"lesson": 21, "masu": "きを つけます", "kanji": "気を つけます", "vi": "chú ý, cẩn thận", "group": 2, "forms": {"dict": "きを つける", "te": "きを つけて", "nai": "きを つけない", "ta": "きを つけた"}},
+    {"lesson": 21, "masu": "りゅうがくします", "kanji": "留学します", "vi": "du học", "group": 3, "forms": {"dict": "りゅうがくする", "te": "りゅうがくして", "nai": "りゅうがくしない", "ta": "りゅうがくした"}}
   ]
 }
