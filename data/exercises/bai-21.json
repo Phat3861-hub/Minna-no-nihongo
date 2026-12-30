@@ -1,0 +1,365 @@
+{
+  "lesson": 21,
+  "questions": [
+    {
+      "question": "あした あめが（　）と おもいます。",
+      "meaning": "Tôi nghĩ ngày mai trời sẽ mưa.",
+      "options": [
+        "ふる",
+        "ふります",
+        "ふって",
+        "ふるだ"
+      ],
+      "answer": 0,
+      "explanation": "Trước と おもいます dùng thể thông thường: ふります → ふる."
+    },
+    {
+      "question": "ミラーさんは あした ひま（　）と おもいます。",
+      "meaning": "Tôi nghĩ ngày mai anh Miller rảnh.",
+      "options": [
+        "だ",
+        "です",
+        "な",
+        "い"
+      ],
+      "answer": 0,
+      "explanation": "な-adj ở hiện tại khẳng định phải có だ trước と: ひまだと おもいます."
+    },
+    {
+      "question": "この マンガは（　）と おもいます。",
+      "meaning": "Tôi nghĩ truyện tranh này thú vị.",
+      "options": [
+        "おもしろい",
+        "おもしろいだ",
+        "おもしろく",
+        "おもしろいな"
+      ],
+      "answer": 0,
+      "explanation": "い-adj giữ nguyên trước と, không thêm だ."
+    },
+    {
+      "question": "かれは てんさい（　）と おもいます。",
+      "meaning": "Tôi nghĩ anh ấy là thiên tài.",
+      "options": [
+        "だ",
+        "な",
+        "の",
+        "い"
+      ],
+      "answer": 0,
+      "explanation": "Danh từ ở hiện tại khẳng định phải có だ trước と: てんさいだと."
+    },
+    {
+      "question": "やまださんは もう うちへ（　）と おもいます。",
+      "meaning": "Tôi nghĩ anh Yamada đã về nhà rồi.",
+      "options": [
+        "かえった",
+        "かえりました",
+        "かえって",
+        "かえり"
+      ],
+      "answer": 0,
+      "explanation": "Việc đã xảy ra (もう): dùng thể た trước と → かえった."
+    },
+    {
+      "question": "かのじょは パーティーに（　）と おもいます。いそがしいですから。",
+      "meaning": "Tôi nghĩ cô ấy sẽ không đến dự tiệc. Vì cô ấy bận.",
+      "options": [
+        "こない",
+        "きない",
+        "くる",
+        "きません"
+      ],
+      "answer": 0,
+      "explanation": "Suy đoán phủ định: thể ない + と. きます → こない."
+    },
+    {
+      "question": "にほんの こうつうに ついて（　）おもいますか。",
+      "meaning": "Bạn nghĩ thế nào về giao thông Nhật Bản?",
+      "options": [
+        "どう",
+        "どうと",
+        "なに",
+        "どんな"
+      ],
+      "answer": 0,
+      "explanation": "Hỏi ý kiến: ～に ついて どう おもいますか. どう không đi với と."
+    },
+    {
+      "question": "にほんの アニメ（　）どう おもいますか。",
+      "meaning": "Bạn nghĩ thế nào về phim hoạt hình Nhật Bản?",
+      "options": [
+        "に ついて",
+        "から",
+        "までに",
+        "を"
+      ],
+      "answer": 0,
+      "explanation": "N に ついて: về N."
+    },
+    {
+      "question": "とうきょうは ぶっかが たかいですね。── わたしも（　）おもいます。",
+      "meaning": "Tokyo vật giá cao nhỉ. ── Tôi cũng nghĩ vậy.",
+      "options": [
+        "そう",
+        "そうと",
+        "それ",
+        "その"
+      ],
+      "answer": 0,
+      "explanation": "Đồng ý với ý kiến người khác: わたしも そう おもいます (không có と)."
+    },
+    {
+      "question": "ねる まえに、「おやすみなさい」（　）いいます。",
+      "meaning": "Trước khi ngủ, người ta nói “Oyasuminasai”.",
+      "options": [
+        "と",
+        "を",
+        "に",
+        "が"
+      ],
+      "answer": 0,
+      "explanation": "Trích dẫn trực tiếp: 「…」と いいます."
+    },
+    {
+      "question": "ごはんを たべる まえに、（　）いいますか。── 「いただきます」と いいます。",
+      "meaning": "Trước khi ăn cơm thì nói gì? ── Nói “Itadakimasu”.",
+      "options": [
+        "なんと",
+        "なにが",
+        "どうと",
+        "どこに"
+      ],
+      "answer": 0,
+      "explanation": "Hỏi nội dung lời nói: なんと いいますか."
+    },
+    {
+      "question": "かちょうは あした しゅっちょう（　）と いいました。",
+      "meaning": "Trưởng nhóm nói rằng ngày mai đi công tác.",
+      "options": [
+        "する",
+        "します",
+        "して",
+        "すると"
+      ],
+      "answer": 0,
+      "explanation": "Trích dẫn gián tiếp: trước と dùng thể thông thường → する."
+    },
+    {
+      "question": "サントスさんは こんばん ひま（　）と いいました。",
+      "meaning": "Anh Santos nói rằng tối nay anh ấy rảnh.",
+      "options": [
+        "だ",
+        "な",
+        "に",
+        "い"
+      ],
+      "answer": 0,
+      "explanation": "な-adj ở hiện tại khẳng định phải có だ trước と いいました."
+    },
+    {
+      "question": "わたしは ぶちょう（　）いけんを いいました。",
+      "meaning": "Tôi đã nêu ý kiến với trưởng phòng.",
+      "options": [
+        "に",
+        "を",
+        "が",
+        "で"
+      ],
+      "answer": 0,
+      "explanation": "Người nghe đi với trợ từ に."
+    },
+    {
+      "question": "ミラーさんは きのうの しけんは（　）と いいました。",
+      "meaning": "Anh Miller nói rằng bài thi hôm qua đã khó.",
+      "options": [
+        "むずかしかった",
+        "むずかしいだった",
+        "むずかしかっただ",
+        "むずかしいでした"
+      ],
+      "answer": 0,
+      "explanation": "い-adj quá khứ thể thông thường: むずかしかった, không thêm だ."
+    },
+    {
+      "question": "なつの きょうとは（　）でしょう？ ── ええ、とても あついです。",
+      "meaning": "Kyoto mùa hè nóng đúng không? ── Vâng, rất nóng.",
+      "options": [
+        "あつい",
+        "あついだ",
+        "あつく",
+        "あついです"
+      ],
+      "answer": 0,
+      "explanation": "い-adj thể thông thường + でしょう？"
+    },
+    {
+      "question": "この はなは（　）でしょう？ ── ほんとうですね。",
+      "meaning": "Hoa này đẹp đúng không? ── Đúng thật nhỉ.",
+      "options": [
+        "きれい",
+        "きれいだ",
+        "きれいな",
+        "きれいです"
+      ],
+      "answer": 0,
+      "explanation": "な-adj và danh từ bỏ だ trước でしょう."
+    },
+    {
+      "question": "あしたの パーティーに（　）でしょう？ ── ええ、いきます。",
+      "meaning": "Ngày mai bạn đi dự tiệc đúng không? ── Vâng, tôi đi.",
+      "options": [
+        "いく",
+        "いきます",
+        "いって",
+        "いくだ"
+      ],
+      "answer": 0,
+      "explanation": "V thể thông thường + でしょう？"
+    },
+    {
+      "question": "あしたは やすみ（　）？ ── ええ、やすみです。",
+      "meaning": "Ngày mai là ngày nghỉ đúng không? ── Vâng, là ngày nghỉ.",
+      "options": [
+        "でしょう",
+        "だでしょう",
+        "なでしょう",
+        "いでしょう"
+      ],
+      "answer": 0,
+      "explanation": "Danh từ + でしょう？, không có だ."
+    },
+    {
+      "question": "おおさか（　）おおきい おまつりが あります。",
+      "meaning": "Ở Osaka có tổ chức lễ hội lớn.",
+      "options": [
+        "で",
+        "に",
+        "を",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "Sự kiện diễn ra ở đâu dùng で: N1 で おまつりが あります."
+    },
+    {
+      "question": "わたしの へや（　）テレビが あります。",
+      "meaning": "Trong phòng tôi có ti vi.",
+      "options": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "Đồ vật tồn tại ở đâu dùng に (khác với sự kiện dùng で)."
+    },
+    {
+      "question": "きのうの かいぎ（　）いけんを いいましたか。",
+      "meaning": "Trong cuộc họp hôm qua bạn có nêu ý kiến không?",
+      "options": [
+        "で",
+        "を",
+        "が",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "で chỉ dịp, hoàn cảnh mà hành động diễn ra."
+    },
+    {
+      "question": "ちょっと コーヒー（　）のみませんか。",
+      "meaning": "Uống cà phê hay gì đó một chút nhé?",
+      "options": [
+        "でも",
+        "だけ",
+        "しか",
+        "にも"
+      ],
+      "answer": 0,
+      "explanation": "N でも: nêu một ví dụ khi mời, gợi ý nhẹ nhàng."
+    },
+    {
+      "question": "もう ８じですね。もう（　）…。",
+      "meaning": "Đã 8 giờ rồi nhỉ. Tôi phải về rồi…",
+      "options": [
+        "かえらないと",
+        "かえりないと",
+        "かえるないと",
+        "かえないと"
+      ],
+      "answer": 0,
+      "explanation": "V ないと (いけません): phải V. かえります (nhóm I) → かえらない."
+    },
+    {
+      "question": "にほんごは むずかしいでしょう？ ── いいえ、そんなに（　）。",
+      "meaning": "Tiếng Nhật khó đúng không? ── Không, không khó lắm.",
+      "options": [
+        "むずかしくないです",
+        "むずかしいです",
+        "むずかしかったです",
+        "むずかしいでしょう"
+      ],
+      "answer": 0,
+      "explanation": "そんなに đi với phủ định: không … lắm."
+    },
+    {
+      "question": "にほんの チームは つよいですから、（　）かつと おもいます。",
+      "meaning": "Đội Nhật Bản mạnh nên tôi nghĩ chắc chắn sẽ thắng.",
+      "options": [
+        "きっと",
+        "そんなに",
+        "いちども",
+        "なかなか"
+      ],
+      "answer": 0,
+      "explanation": "きっと: chắc chắn, nhất định. Các từ còn lại đi với phủ định."
+    },
+    {
+      "question": "きのうの サッカーの しあい（　）まけました。",
+      "meaning": "Tôi đã thua trận bóng đá hôm qua.",
+      "options": [
+        "に",
+        "を",
+        "が",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "しあいに かちます／まけます: thắng / thua trận đấu."
+    },
+    {
+      "question": "この じしょは とても（　）と おもいます。",
+      "meaning": "Tôi nghĩ quyển từ điển này rất có ích.",
+      "options": [
+        "やくに たつ",
+        "やくに たちます",
+        "やくに たって",
+        "やくに たち"
+      ],
+      "answer": 0,
+      "explanation": "Trước と dùng thể thông thường: やくに たちます → やくに たつ."
+    },
+    {
+      "question": "くるま（　）きを つけて ください。",
+      "meaning": "Hãy cẩn thận xe cộ.",
+      "options": [
+        "に",
+        "を",
+        "が",
+        "で"
+      ],
+      "answer": 0,
+      "explanation": "N に きを つけます: chú ý, cẩn thận với N."
+    },
+    {
+      "question": "ここは バスが すくないですから、（　）だと おもいます。",
+      "meaning": "Ở đây ít xe buýt nên tôi nghĩ là bất tiện.",
+      "options": [
+        "ふべん",
+        "べんり",
+        "ゆうめい",
+        "ひま"
+      ],
+      "answer": 0,
+      "explanation": "ふべん[な]: bất tiện, trái nghĩa với べんり[な]."
+    }
+  ]
+}

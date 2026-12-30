@@ -1,0 +1,145 @@
+{
+  "lesson": 21,
+  "title": "～と おもいます, ～と いいます, ～でしょう？",
+  "points": [
+    {
+      "pattern": "Thể thông thường + と おもいます",
+      "meaning": "Tôi nghĩ rằng… / Chắc là…",
+      "explanations": [
+        "Dùng để nói phán đoán, suy đoán của người nói. Hay đi với たぶん (có lẽ), きっと (chắc chắn).",
+        "Trước と dùng thể thông thường (Bài 20): V／い-adj giữ nguyên, な-adj／N phải có だ ở hiện tại khẳng định: ひまだと おもいます, あめだと おもいます.",
+        "Suy đoán phủ định: đặt phủ định ở vế trước と: こないと おもいます (tôi nghĩ là không đến).",
+        "Thì của vế trước と không phụ thuộc vào おもいます: việc đã xảy ra thì dùng thể た: もう かえったと おもいます."
+      ],
+      "examples": [
+        { "jp": "あした あめが ふると おもいます。", "vi": "Tôi nghĩ ngày mai trời sẽ mưa." },
+        { "jp": "ミラーさんは たぶん もう ねたと おもいます。", "vi": "Tôi nghĩ có lẽ anh Miller đã ngủ rồi." },
+        { "jp": "やまださんは この ニュースを しらないと おもいます。", "vi": "Tôi nghĩ anh Yamada không biết tin này." },
+        { "jp": "かのじょは きっと げんきだと おもいます。", "vi": "Tôi nghĩ chắc chắn cô ấy khỏe." }
+      ]
+    },
+    {
+      "pattern": "[N に ついて] どう おもいますか",
+      "meaning": "Bạn nghĩ thế nào [về N]?",
+      "explanations": [
+        "Dùng để hỏi ý kiến của người nghe. Trước おもいますか là どう, không có と (sai: どうと おもいますか).",
+        "Trả lời ý kiến: Thể thông thường + と おもいます.",
+        "Đồng ý với ý kiến của người khác: わたしも そう おもいます (tôi cũng nghĩ vậy). Không đồng ý: わたしは そう おもいません.",
+        "い-adj không thêm だ trước と: べんりだと (な-adj) nhưng おもしろいと (い-adj)."
+      ],
+      "examples": [
+        { "jp": "にほんの こうつうに ついて どう おもいますか。── べんりですが、たかいと おもいます。", "vi": "Bạn nghĩ thế nào về giao thông Nhật Bản? ── Tôi nghĩ tiện lợi nhưng đắt." },
+        { "jp": "この デザインは どう おもいますか。── とても いいと おもいます。", "vi": "Bạn nghĩ thế nào về thiết kế này? ── Tôi nghĩ rất đẹp." },
+        { "jp": "とうきょうは ぶっかが たかいですね。── わたしも そう おもいます。", "vi": "Tokyo vật giá cao nhỉ. ── Tôi cũng nghĩ vậy." }
+      ]
+    },
+    {
+      "pattern": "「Câu nói」 と いいます",
+      "meaning": "Nói “…” (trích dẫn trực tiếp)",
+      "explanations": [
+        "Nhắc lại y nguyên lời nói, đặt trong ngoặc 「 」 rồi thêm と いいます.",
+        "Dùng để nói lời chào, câu nói theo thói quen, hoặc thuật lại đúng nguyên văn lời ai đó: ～と いいました.",
+        "Trong ngoặc giữ nguyên cách nói gốc, kể cả です／ます."
+      ],
+      "examples": [
+        { "jp": "ねる まえに、「おやすみなさい」と いいます。", "vi": "Trước khi ngủ, người ta nói “Oyasuminasai”." },
+        { "jp": "ごはんを たべる まえに、なんと いいますか。──「いただきます」と いいます。", "vi": "Trước khi ăn cơm thì nói gì? ── Nói “Itadakimasu”." },
+        { "jp": "ミラーさんは「あした やすみます」と いいました。", "vi": "Anh Miller đã nói: “Ngày mai tôi nghỉ”." }
+      ]
+    },
+    {
+      "pattern": "Thể thông thường + と いいます",
+      "meaning": "Nói rằng… (trích dẫn gián tiếp)",
+      "explanations": [
+        "Truyền đạt lại nội dung lời nói, không dùng ngoặc 「 」. Trước と dùng thể thông thường.",
+        "Thì của vế trước と không phụ thuộc vào thì của いいます／いいました.",
+        "な-adj／N ở hiện tại khẳng định phải có だ: ひまだと いいました.",
+        "Người nghe đi với trợ từ に: しゃちょうに いけんを いいます, ぶちょうに ～と いいました."
+      ],
+      "examples": [
+        { "jp": "ミラーさんは あした やすむと いいました。", "vi": "Anh Miller nói rằng ngày mai anh ấy nghỉ." },
+        { "jp": "かちょうは らいしゅう おおさかへ しゅっちょうすると いいました。", "vi": "Trưởng nhóm nói rằng tuần sau đi công tác Osaka." },
+        { "jp": "サントスさんは しけんは かんたんだったと いいました。", "vi": "Anh Santos nói rằng bài thi đã dễ." },
+        { "jp": "わたしは ともだちに パーティーに いかないと いいました。", "vi": "Tôi đã nói với bạn là tôi không đi dự tiệc." }
+      ]
+    },
+    {
+      "pattern": "Thể thông thường + でしょう？",
+      "meaning": "…đúng không? / …phải không? (tìm sự đồng tình)",
+      "explanations": [
+        "Lên giọng ở cuối câu, dùng khi người nói cho rằng người nghe cũng biết và sẽ đồng ý với mình.",
+        "V／い-adj: thể thông thường + でしょう. な-adj／N: bỏ だ: きれいでしょう？, やすみでしょう？ (sai: きれいだでしょう).",
+        "Khác với ～ですか (hỏi điều mình không biết), でしょう？ là xác nhận điều mình nghĩ là đúng.",
+        "Trả lời đồng ý: ええ／はい、… Không đồng ý: いいえ、… hoặc いいえ、そんなに …ないです."
+      ],
+      "examples": [
+        { "jp": "あした パーティーに いくでしょう？ ── ええ、いきます。", "vi": "Ngày mai bạn đi dự tiệc đúng không? ── Vâng, tôi đi." },
+        { "jp": "ほっかいどうは さむかったでしょう？ ── いいえ、そんなに さむくなかったです。", "vi": "Hokkaido lạnh lắm phải không? ── Không, không lạnh đến thế." },
+        { "jp": "この えは きれいでしょう？ ── ほんとうですね。", "vi": "Bức tranh này đẹp đúng không? ── Đúng thật nhỉ." }
+      ]
+    },
+    {
+      "pattern": "N1 (nơi chốn) で N2 が あります",
+      "meaning": "N2 được tổ chức / diễn ra ở N1",
+      "explanations": [
+        "Khi N2 là sự kiện (おまつり, パーティー, しあい, コンサート, かいぎ, じしん…), あります nghĩa là “được tổ chức, diễn ra”. Nơi chốn dùng trợ từ で.",
+        "So sánh với Bài 10: N1 に N2 が あります chỉ sự tồn tại của đồ vật: へやに テレビが あります."
+      ],
+      "examples": [
+        { "jp": "きょうとで ゆうめいな おまつりが あります。", "vi": "Ở Kyoto có tổ chức lễ hội nổi tiếng." },
+        { "jp": "こうべで サッカーの しあいが あります。", "vi": "Ở Kobe có trận đấu bóng đá." },
+        { "jp": "３じから かいぎしつで かいぎが あります。", "vi": "Từ 3 giờ có cuộc họp ở phòng họp." }
+      ]
+    },
+    {
+      "pattern": "N (dịp, hoàn cảnh) で",
+      "meaning": "Trong / tại dịp N",
+      "explanations": [
+        "Trợ từ で cũng dùng để chỉ hoàn cảnh, dịp mà hành động diễn ra: かいぎで, しあいで, パーティーで, しけんで."
+      ],
+      "examples": [
+        { "jp": "かいぎで なにか いけんを いいましたか。", "vi": "Trong cuộc họp bạn có nêu ý kiến gì không?" },
+        { "jp": "きのうの しあいで にほんの チームが かちました。", "vi": "Trong trận đấu hôm qua, đội Nhật Bản đã thắng." }
+      ]
+    },
+    {
+      "pattern": "N でも V",
+      "meaning": "N hay gì đó (đưa ra gợi ý nhẹ nhàng)",
+      "explanations": [
+        "Khi mời, đề nghị, でも nêu một ví dụ tiêu biểu, để người nghe tự do chọn thứ khác.",
+        "でも thay cho を, が: ビールを のみませんか → ビールでも のみませんか."
+      ],
+      "examples": [
+        { "jp": "ちょっと ビールでも のみませんか。", "vi": "Uống bia hay gì đó một chút nhé?" },
+        { "jp": "つかれましたね。コーヒーでも のみましょう。", "vi": "Mệt rồi nhỉ. Uống cà phê hay gì đó đi." }
+      ]
+    },
+    {
+      "pattern": "V ないと…",
+      "meaning": "Phải V… (nói lửng)",
+      "explanations": [
+        "Là cách nói lược của V ないと いけません, nghĩa gần giống V なければ なりません (Bài 17).",
+        "Cách chia: thể ない + と: かえらない → かえらないと….",
+        "もう かえらないと… hay dùng khi xin phép ra về một cách nhẹ nhàng."
+      ],
+      "examples": [
+        { "jp": "あ、もう ６じですね。もう かえらないと…。", "vi": "A, đã 6 giờ rồi nhỉ. Tôi phải về rồi…" },
+        { "jp": "あした しけんが あります。べんきょうしないと…。", "vi": "Ngày mai có bài thi. Tôi phải học…" }
+      ]
+    },
+    {
+      "pattern": "Hội thoại: ひさしぶりですね / もちろん / そんなに ～ない",
+      "meaning": "Một số cách nói trong Bài 21",
+      "explanations": [
+        "ひさしぶりですね: chào người lâu ngày mới gặp lại.",
+        "もちろん: “tất nhiên”, dùng khi khẳng định điều hiển nhiên.",
+        "そんなに + phủ định: “không … lắm”, mức độ không như người nghe nghĩ."
+      ],
+      "examples": [
+        { "jp": "ひさしぶりですね。おげんきですか。", "vi": "Lâu quá không gặp nhỉ. Anh có khỏe không?" },
+        { "jp": "こんばんの しあいを みますか。── もちろん みます。", "vi": "Tối nay bạn có xem trận đấu không? ── Tất nhiên là xem." },
+        { "jp": "にほんごは むずかしいでしょう？ ── いいえ、そんなに むずかしくないです。", "vi": "Tiếng Nhật khó đúng không? ── Không, không khó lắm." }
+      ]
+    }
+  ]
+}
